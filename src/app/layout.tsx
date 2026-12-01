@@ -1,58 +1,43 @@
-import Navbar from "@/components/navbar";
-import { ThemeProvider } from "@/components/theme-provider";
-import { TooltipProvider } from "@/components/ui/tooltip";
-import { DATA } from "@/data/resume";
-import { cn } from "@/lib/utils";
+import { PROFILE } from "@/data/profile";
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import { FlickeringGrid } from "@/components/magicui/flickering-grid";
-
-const geist = Geist({
-  subsets: ["latin"],
-  variable: "--font-sans",
-  display: "swap",
-});
-
-const geistMono = Geist_Mono({
-  subsets: ["latin"],
-  variable: "--font-mono",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
-  metadataBase: new URL(DATA.url),
+  metadataBase: new URL(PROFILE.url),
   title: {
-    default: `${DATA.name} — Software Engineer, Founder & CTO`,
-    template: `%s | ${DATA.name}`,
+    default: `${PROFILE.name} - ${PROFILE.role}`,
+    template: `%s | ${PROFILE.name}`,
   },
-  description: DATA.description,
+  description:
+    "Software Engineer, Founder & CTO at ZenLab Studio, and Indonesian AI & Web3 Builder based in Jakarta, Indonesia.",
   keywords: [
     "Wakhid Pangestu",
     "Software Engineer Indonesia",
     "ZenLab Studio",
     "Teknify.id",
+    "AI Engineer Indonesia",
     "Web3 Builder Indonesia",
     "Full Stack Developer Jakarta",
     "Next.js Developer",
-    "Rust Developer",
-    "Solidity Developer",
+    "TypeScript Developer",
     "ZAP Zero Answer Policy",
     "Zaky",
     "Guyub",
     "Pandu Web3",
+    "R303 JUDOLRADAR OS",
   ],
-  authors: [{ name: DATA.name, url: DATA.url }],
-  creator: DATA.name,
-  publisher: DATA.name,
+  authors: [{ name: PROFILE.name, url: PROFILE.url }],
+  creator: PROFILE.name,
+  publisher: PROFILE.name,
   alternates: {
-    canonical: DATA.url,
+    canonical: PROFILE.url,
   },
   openGraph: {
-    title: `${DATA.name} — Software Engineer, Founder & CTO`,
-    description: DATA.description,
-    url: DATA.url,
-    siteName: DATA.name,
+    title: `${PROFILE.name} - ${PROFILE.role}`,
+    description:
+      "Software Engineer, Founder & CTO at ZenLab Studio, and Indonesian AI & Web3 Builder based in Jakarta, Indonesia.",
+    url: PROFILE.url,
+    siteName: PROFILE.name,
     locale: "en_US",
     type: "website",
     images: [
@@ -60,14 +45,15 @@ export const metadata: Metadata = {
         url: "/opengraph-image",
         width: 1200,
         height: 630,
-        alt: `${DATA.name} — ${DATA.description}`,
+        alt: `${PROFILE.name} - ${PROFILE.role}`,
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: `${DATA.name} — Software Engineer, Founder & CTO`,
-    description: DATA.description,
+    title: `${PROFILE.name} - ${PROFILE.role}`,
+    description:
+      "Software Engineer, Founder & CTO at ZenLab Studio, and Indonesian AI & Web3 Builder based in Jakarta, Indonesia.",
     images: ["/opengraph-image"],
   },
   robots: {
@@ -88,21 +74,20 @@ const jsonLd = {
   "@graph": [
     {
       "@type": "WebSite",
-      "@id": `${DATA.url}/#website`,
-      url: DATA.url,
-      name: `${DATA.name} Portfolio`,
-      description: DATA.description,
-      author: { "@id": `${DATA.url}/#person` },
+      "@id": `${PROFILE.url}/#website`,
+      url: PROFILE.url,
+      name: `${PROFILE.name} Portfolio`,
+      description: `${PROFILE.role} based in ${PROFILE.location}.`,
+      author: { "@id": `${PROFILE.url}/#person` },
     },
     {
       "@type": "Person",
-      "@id": `${DATA.url}/#person`,
-      name: DATA.name,
-      url: DATA.url,
-      image: `${DATA.url}${DATA.avatarUrl}`,
+      "@id": `${PROFILE.url}/#person`,
+      name: PROFILE.name,
+      url: PROFILE.url,
+      image: `${PROFILE.url}${PROFILE.avatar}`,
       jobTitle: "Founder, CTO & Software Engineer",
-      description: DATA.summary,
-      email: `mailto:${DATA.contact.email}`,
+      email: `mailto:${PROFILE.contact.email}`,
       address: {
         "@type": "PostalAddress",
         addressLocality: "Jakarta",
@@ -111,35 +96,35 @@ const jsonLd = {
       worksFor: {
         "@type": "Organization",
         name: "ZenLab Studio",
-        description:
-          "SaaS startup and software engineering studio building business software for UMKM to enterprise clients, with hardware services via Teknify.id.",
+        url: PROFILE.contact.studio,
       },
       alumniOf: {
         "@type": "CollegeOrUniversity",
         name: "Universitas Indraprasta PGRI (UNINDRA)",
         url: "https://www.unindra.ac.id/",
       },
-      knowsAbout: DATA.skillGroups.flatMap((group) => group.skills),
+      knowsAbout: PROFILE.skills.flatMap((group) => group.items),
       sameAs: [
-        DATA.contact.social.GitHub.url,
-        DATA.contact.social.LinkedIn.url,
-        DATA.contact.social.Instagram.url,
+        PROFILE.contact.github,
+        PROFILE.contact.linkedin,
+        PROFILE.contact.instagram,
+        PROFILE.contact.studio,
       ],
     },
     {
       "@type": "ItemList",
-      "@id": `${DATA.url}/#projects`,
+      "@id": `${PROFILE.url}/#projects`,
       name: "Selected Projects by Wakhid Pangestu",
-      itemListElement: DATA.projects.map((project, index) => ({
+      itemListElement: PROFILE.projects.map((project, index) => ({
         "@type": "ListItem",
         position: index + 1,
         item: {
           "@type": "SoftwareApplication",
-          name: project.title,
+          name: project.name,
           description: project.description,
-          url: project.website,
+          url: project.website ?? project.github ?? PROFILE.url,
           applicationCategory: "WebApplication",
-          author: { "@id": `${DATA.url}/#person` },
+          author: { "@id": `${PROFILE.url}/#person` },
         },
       })),
     },
@@ -152,38 +137,13 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body
-        suppressHydrationWarning
-        className={cn(
-          "min-h-screen bg-background font-sans antialiased relative",
-          geist.variable,
-          geistMono.variable
-        )}
-      >
+    <html lang="en" className="h-full antialiased">
+      <body className="min-h-full bg-[#f5f5f7] text-[#1d1d1f]">
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
-        <ThemeProvider attribute="class" defaultTheme="light">
-          <TooltipProvider delayDuration={0}>
-            <div className="absolute inset-0 top-0 left-0 right-0 h-[100px] overflow-hidden z-0">
-              <FlickeringGrid
-                className="h-full w-full"
-                squareSize={2}
-                gridGap={2}
-                style={{
-                  maskImage: "linear-gradient(to bottom, black, transparent)",
-                  WebkitMaskImage: "linear-gradient(to bottom, black, transparent)",
-                }}
-              />
-            </div>
-            <div className="relative z-10 max-w-2xl mx-auto py-12 pb-24 sm:py-24 px-6">
-              {children}
-            </div>
-            <Navbar />
-          </TooltipProvider>
-        </ThemeProvider>
+        {children}
       </body>
     </html>
   );

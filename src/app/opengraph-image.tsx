@@ -3,7 +3,7 @@ import { readFile } from "node:fs/promises";
 import path from "node:path";
 import { DATA } from "@/data/resume";
 
-export const alt = `${DATA.name} — ${DATA.description}`;
+export const alt = `${DATA.name} - ${DATA.description}`;
 export const size = {
   width: 1200,
   height: 630,

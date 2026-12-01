@@ -1,42 +1,39 @@
 # Wakhid Pangestu
 
-> Software Engineer, Founder & CTO at ZenLab Studio, and Indonesian Web3 & AI Builder based in Jakarta, Indonesia.
+> Software Engineer, Founder & CTO at ZenLab Studio, and Indonesian AI & Web3 Builder based in Jakarta, Indonesia.
 
 - Website: https://www.wakhidpangestu.web.id
+- CV PDF: https://www.wakhidpangestu.web.id/CV_Wakhid_Pangestu_EN.pdf
+- Studio: https://zenlabstudio.biz.id
+- Bio-Link Hub: https://link.zenlabstudio.biz.id
 - GitHub: https://github.com/wakhidpangestu
 - LinkedIn: https://www.linkedin.com/in/wakhidpangestu
 - Instagram: https://www.instagram.com/wakhidpangestu/
 - Email: wakhidpangestu1@gmail.com
 
-## Work Experience
+## Experience
 
-- **ZenLab Studio** — Founder, CTO & Software Engineer (August 2023 – Present)
-  - SaaS startup and software engineering studio building custom business software and digital products for UMKM through enterprise clients.
-  - Hardware services division via **Teknify.id** for on-demand gadget diagnostics, repair, and maintenance.
-- **CV. Fenta Mitra Teknologi** — IT Support Technician (January 2023 – May 2023)
+- **ZenLab Studio** - Founder, CTO & Software Engineer (August 2023 - Present)
+  - SaaS startup and software engineering studio shipping custom websites, Admin OS platforms, Gemini AI workflows, and real-time Supabase systems.
+  - Branded bio-link hub (`link.zenlabstudio.biz.id`) and hardware services division via **Teknify.id**.
+- **Dicoding Community Network UNINDRA** - Technical Mentor, AI Engineer Path (November 2025 - May 2026)
+  - Mentored learners in Python, AI/ML fundamentals, LLMs, RAG, AI Agents, and LangChain; Speaker for Breaking Into Data & AI (January 2026).
+- **Freelance Software Engineer** - Full-Stack & Frontend Developer (May 2024 - Present)
+  - Built responsive web apps, booking showcases, and custom CMS platforms with React, Next.js, TypeScript, Node.js, PHP, PostgreSQL, Vercel, and AWS.
+- **CV. Fenta Mitra Teknologi** - IT Support Technician (January 2023 - May 2023)
+  - Installed and configured Windows across 30+ workstations, Active Directory support, networking, and preventive maintenance.
 
-## Selected Projects & Hackathon Rankings
+## Selected Projects & Competitions
 
-- **ZAP (Zero Answer Policy)** — LOGICODIX 2026 · #10 Top Semifinalist
-  - Socratic cognitive AI math tutor and real-time 3D interactive whiteboard powered by Three.js/WebGL and SymPy deterministic verification.
-  - Website: https://chatzap.web.id | GitHub: https://github.com/wakhidpangestu/ZAP
-- **Zaky** — UINIC 8.0 · #9 Top Semifinalist
-  - Federated zakat distribution verification network featuring 4-eyes segregation, append-only hash-chain audit trails, Ed25519 cross-institutional attestation, and 3D office simulation.
-  - Website: https://zakyapp.vercel.app | GitHub: https://github.com/wakhidpangestu/zaky
-- **Guyub** — GDGoC ITB STACK 2026 · Top Semifinalist (In Progress)
-  - All-in-one event operations platform for communities and campus organizations built with Flutter Web & Firebase.
-  - Website: https://guyubapp.web.id | GitHub: https://github.com/wakhidpangestu/guyub
-- **Pandu** — ETHJKT Hackathon · #12 · 2026
-  - Web3 real-world asset (RWA) project exploring onchain rails for real-world assets.
-  - Website: https://www.panduweb3.my.id | GitHub: https://github.com/PANDUWEB3/pandu
-
-## Core Skills
-
-- Frontend, Mobile & Desktop: TypeScript, React.js, Next.js, Tailwind CSS, Flutter, Kotlin, Electron
-- Systems & Backend: Rust, Java, Node.js, Python, PostgreSQL
-- Web3 & AI: Solidity, Viem, AI Agents
+- **ZenLab Studio** - https://zenlabstudio.biz.id
+- **ZAP (Zero Answer Policy)** - LOGICODIX 2026 · #10 Top Semifinalist | https://chatzap.web.id | https://github.com/wakhidpangestu/ZAP
+- **Zaky** - UINIC 8.0 · #9 Top Semifinalist | https://zakyapp.vercel.app | https://github.com/wakhidpangestu/zaky
+- **Guyub** - GDGoC ITB STACK 2026 · Top Semifinalist | https://guyubapp.web.id | https://github.com/wakhidpangestu/guyub
+- **Pandu** - ETHJKT Hackathon 2026 · #12 Placement | https://www.panduweb3.my.id | https://github.com/PANDUWEB3/pandu
+- **R303 (JUDOLRADAR OS)** - IMPHNEN Hackathon Anti-Judol | https://github.com/wakhidpangestu/R303
+- **SAWARGA (Tim Katalis)** - AIRIMPACT 2026 Proposal (UNINDRA x UNJ)
 
 ## Education
 
-- **Universitas Indraprasta PGRI (UNINDRA)** — Bachelor of Technology, Informatics Engineering (2024 – 2028)
-- **SMK Negeri 3 Depok** — Computer and Network Engineering (2021 – 2024)
+- **Universitas Indraprasta PGRI (UNINDRA)** - Bachelor of Technology, Informatics Engineering, GPA 3.72/4.00 (2024 - 2028)
+- **SMK Negeri 3 Depok** - High School Diploma, Computer and Network Engineering, Grade 87/100 (2021 - 2024)

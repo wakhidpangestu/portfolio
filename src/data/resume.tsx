@@ -70,7 +70,7 @@ export const DATA = {
       title: "ZAP (Zero Answer Policy)",
       dates: "LOGICODIX 2026 · #10 Top Semifinalist",
       description:
-        "Socratic cognitive AI math tutor and real-time 3D interactive whiteboard powered by Three.js/WebGL and SymPy deterministic verification—guiding students to discover solutions instead of giving away answers.",
+        "Socratic cognitive AI math tutor and real-time 3D interactive whiteboard powered by Three.js/WebGL and SymPy deterministic verification-guiding students to discover solutions instead of giving away answers.",
       tags: ["Next.js", "TypeScript", "Three.js", "Python", "SymPy", "AI Tutor"],
       image: "/zap.svg",
       github: "https://github.com/wakhidpangestu/ZAP",
@@ -90,7 +90,7 @@ export const DATA = {
       title: "Guyub",
       dates: "GDGoC ITB STACK 2026 · Top Semifinalist (In Progress)",
       description:
-        "All-in-one event operations platform for communities and campus organizations—unifying admin, organizer, committee, and attendee workflows in a single Flutter Web & Firebase application.",
+        "All-in-one event operations platform for communities and campus organizations-unifying admin, organizer, committee, and attendee workflows in a single Flutter Web & Firebase application.",
       tags: ["Flutter", "Dart", "Firebase", "Cloud Functions", "Firestore"],
       image: "/guyub.svg",
       github: "https://github.com/wakhidpangestu/guyub",
@@ -123,11 +123,11 @@ export const DATA = {
       dates: "#10 Top Semifinalist · 2026",
       logoUrl: "/logicodix.png",
       description:
-        "Built ZAP (Zero Answer Policy) with team unindra_coders—a Socratic cognitive AI math tutor and real-time 3D interactive whiteboard powered by Three.js/WebGL and SymPy deterministic verification.",
+        "Built ZAP (Zero Answer Policy) with team unindra_coders-a Socratic cognitive AI math tutor and real-time 3D interactive whiteboard powered by Three.js/WebGL and SymPy deterministic verification.",
       github: "https://github.com/wakhidpangestu/ZAP",
     },
     {
-      title: "UINIC 8.0 — Web Development Competition",
+      title: "UINIC 8.0 - Web Development Competition",
       location: "Yogyakarta, Indonesia",
       dates: "#9 Top Semifinalist · 2026",
       logoUrl: "/uinic.png",
