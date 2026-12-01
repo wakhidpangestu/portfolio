@@ -1,5 +1,6 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
   <rect width="64" height="64" fill="#2D3E50"/>
-  <path fill-rule="evenodd" clip-rule="evenodd" d="M19 16H33.5C43.165 16 50 22.7 50 32C50 41.3 43.165 48 33.5 48H19V16ZM26.5 23V41H33.2C38.6 41 42.3 37.5 42.3 32C42.3 26.5 38.6 23 33.2 23H26.5Z" fill="#FFFFFF"/>
-  <path d="M29.5 27.5L34.5 32L29.5 36.5" stroke="#38BDF8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Official Dicoding iconic white rounded geometric 'g' -->
+  <ellipse cx="32" cy="25.5" rx="11.8" ry="12.5" stroke="#FFFFFF" stroke-width="5.8"/>
+  <path d="M43.8 25.5V39.2C43.8 46.8 38.4 51.8 31.2 51.8C26.2 51.8 22.4 49.6 20.4 46.2" stroke="#FFFFFF" stroke-width="5.8" stroke-linecap="round"/>
 </svg>
