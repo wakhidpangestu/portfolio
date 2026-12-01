@@ -1,10 +1,26 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" fill="#090D14"/>
-  <path d="M32 32L46.5 17.5A20.5 20.5 0 0 1 52.5 32H32Z" fill="#10B981" fill-opacity="0.22"/>
-  <circle cx="32" cy="32" r="20.5" stroke="#10B981" stroke-opacity="0.32" stroke-width="2"/>
-  <circle cx="32" cy="32" r="13" stroke="#10B981" stroke-opacity="0.55" stroke-width="2"/>
-  <path d="M32 9V14M32 50V55M9 32H14M50 32H55" stroke="#10B981" stroke-opacity="0.4" stroke-width="2" stroke-linecap="round"/>
-  <path d="M32 32L46.5 17.5" stroke="#10B981" stroke-width="3" stroke-linecap="round"/>
-  <circle cx="42" cy="22" r="2.6" fill="#34D399"/>
-  <circle cx="32" cy="32" r="3.4" fill="#10B981"/>
+  <defs>
+    <linearGradient id="r303-sweep" x1="32" y1="32" x2="48" y2="16" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#34D399" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="r303-beam" x1="32" y1="32" x2="45.5" y2="18.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#2DD4BF"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" fill="#0B0D12"/>
+  <!-- Subtle precision radar sweep wedge -->
+  <path d="M32 32L45.4 18.6A19 19 0 0 1 51 32H32Z" fill="url(#r303-sweep)"/>
+  <!-- Delicate concentric arcs -->
+  <circle cx="32" cy="32" r="19" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
+  <circle cx="32" cy="32" r="12" stroke="#2DD4BF" stroke-opacity="0.34" stroke-width="1.5"/>
+  <!-- Precision 4-axis micro ticks -->
+  <path d="M32 10.5V14.5M32 49.5V53.5M10.5 32H14.5M49.5 32H53.5" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1.5" stroke-linecap="round"/>
+  <!-- Crisp radar beam -->
+  <path d="M32 32L45.2 18.8" stroke="url(#r303-beam)" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Target ping & center beacon -->
+  <circle cx="42.5" cy="24.5" r="2.2" fill="#34D399"/>
+  <circle cx="42.5" cy="24.5" r="4.2" fill="#34D399" fill-opacity="0.22"/>
+  <circle cx="32" cy="32" r="2.8" fill="#FFFFFF"/>
 </svg>
