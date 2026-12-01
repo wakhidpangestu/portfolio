@@ -154,13 +154,20 @@ export function PortfolioPage() {
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(
     null
   );
+  const [lightboxImage, setLightboxImage] = useState<{
+    src: string;
+    alt: string;
+  } | null>(null);
   const [activeTab, setActiveTab] = useState<"competitions" | "certifications">(
     "competitions"
   );
 
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setSelectedProject(null);
+      if (e.key === "Escape") {
+        setSelectedProject(null);
+        setLightboxImage(null);
+      }
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
@@ -473,6 +480,28 @@ export function PortfolioPage() {
                       </li>
                     ))}
                   </ul>
+
+                  {exp.images && exp.images.length > 0 && (
+                    <div className="col-span-2 mt-3 flex flex-wrap gap-2">
+                      {exp.images.map((img) => (
+                        <button
+                          key={img.src}
+                          type="button"
+                          onClick={() => setLightboxImage(img)}
+                          aria-label={`View photo: ${img.alt}`}
+                          className="group relative block cursor-zoom-in overflow-hidden rounded-2xl bg-[#f5f5f7] ring-1 ring-black/[0.06]"
+                        >
+                          <img
+                            src={img.src}
+                            alt={img.alt}
+                            loading="lazy"
+                            className="h-28 w-auto object-cover transition duration-300 group-hover:scale-105 sm:h-36"
+                          />
+                          <span className="absolute inset-0 bg-black/0 transition group-hover:bg-black/10" />
+                        </button>
+                      ))}
+                    </div>
+                  )}
 
                   {exp.tech.length > 0 && (
                     <div className="col-span-2 mt-3 flex flex-wrap gap-1.5">
@@ -1090,6 +1119,58 @@ export function PortfolioPage() {
                   </a>
                 )}
               </div>
+            </motion.div>
+          </motion.div>
+        )}
+      </AnimatePresence>
+
+      {/* EXPERIENCE PHOTO LIGHTBOX MODAL */}
+      <AnimatePresence>
+        {lightboxImage && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.16 }}
+            onClick={() => setLightboxImage(null)}
+            className="fixed inset-0 z-[70] flex flex-col items-center justify-center bg-black/80 p-4 backdrop-blur-md"
+            role="dialog"
+            aria-modal="true"
+            aria-label={lightboxImage.alt}
+          >
+            <button
+              type="button"
+              onClick={() => setLightboxImage(null)}
+              aria-label="Close photo preview"
+              className="fixed top-4 right-4 grid size-10 cursor-pointer place-items-center rounded-full bg-white/15 text-white ring-1 ring-white/20 backdrop-blur-md transition hover:bg-white/25 sm:top-6 sm:right-6"
+            >
+              <svg
+                className="size-5"
+                fill="none"
+                stroke="currentColor"
+                strokeWidth="2"
+                viewBox="0 0 24 24"
+              >
+                <path d="M18 6 6 18M6 6l12 12" />
+              </svg>
+            </button>
+
+            <motion.div
+              initial={{ opacity: 0, scale: 0.95 }}
+              animate={{ opacity: 1, scale: 1 }}
+              exit={{ opacity: 0, scale: 0.95 }}
+              transition={{ duration: 0.18 }}
+              onClick={(e) => e.stopPropagation()}
+              className="flex max-h-[90vh] max-w-[92vw] flex-col items-center gap-3"
+            >
+              <img
+                src={lightboxImage.src}
+                alt={lightboxImage.alt}
+                className="max-h-[80vh] max-w-full rounded-2xl object-contain shadow-2xl ring-1 ring-white/15"
+              />
+              <p className="max-w-xl rounded-full bg-black/50 px-4 py-1.5 text-center text-xs text-white/90 ring-1 ring-white/10 backdrop-blur-md sm:text-sm">
+                {lightboxImage.alt}
+              </p>
             </motion.div>
           </motion.div>
         )}

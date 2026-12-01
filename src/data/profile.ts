@@ -13,6 +13,7 @@ export interface ExperienceItem {
   logo: string;
   logoFit?: "cover" | "contain";
   bullets: RichTextSegment[][];
+  images?: { src: string; alt: string }[];
   tech: string[];
 }
 
@@ -251,6 +252,20 @@ export const PROFILE = {
         [
           { text: "Assisted with Active Directory user account administration, OS deployments, software updates, and technical support documentation." },
         ],
+      ],
+      images: [
+        {
+          src: "/experience/fenta-2.jpg",
+          alt: "Laptop hardware disassembly and diagnostics at CV. Fenta Mitra Teknologi",
+        },
+        {
+          src: "/experience/fenta-3.jpg",
+          alt: "Motherboard and BGA rework workstation inspection at CV. Fenta Mitra Teknologi",
+        },
+        {
+          src: "/experience/fenta-1.jpg",
+          alt: "Internship completion certificate handover at CV. Fenta Mitra Teknologi",
+        },
       ],
       tech: ["Linux", "MikroTik", "Git"],
     },
