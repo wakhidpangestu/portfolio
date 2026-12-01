@@ -216,11 +216,11 @@ export const PROFILE = {
         },
         {
           src: "/experience/zenlab-2.jpg",
-          alt: "Engineering workstation building ZenLab Studio web platform",
+          alt: "Building ZenLab Studio analytics and client products on MacBook",
         },
         {
           src: "/experience/zenlab-3.png",
-          alt: "ZenLab Studio production showcase and custom bio-link hub",
+          alt: "ZenLab Studio production website and custom bio-link hub showcase",
         },
       ],
       tech: ["TypeScript", "Next.js", "React", "Tailwind CSS", "Node.js", "Supabase", "PostgreSQL", "Gemini API", "Vercel"],
