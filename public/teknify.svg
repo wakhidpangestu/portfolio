@@ -1,6 +1,8 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100" width="512" height="512" fill="none">
-  <!-- Teknify.id Official Brand Mark: Monolith Split (1-Color Monochrome Dark) -->
-  <path d="M 36 14 L 66 14 L 54 26 L 41 26 L 26 41 L 26 54 L 14 66 L 14 36 Z" fill="#080708"/>
-  <path d="M 72 18 L 82 28 L 28 82 L 18 72 Z" fill="#080708"/>
-  <path d="M 64 86 L 34 86 L 46 74 L 59 74 L 74 59 L 74 46 L 86 34 L 86 64 Z" fill="#080708"/>
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <rect width="64" height="64" fill="#FFFFFF"/>
+  <g transform="translate(8,8) scale(0.48)">
+    <path d="M 36 14 L 66 14 L 54 26 L 41 26 L 26 41 L 26 54 L 14 66 L 14 36 Z" fill="#111113"/>
+    <path d="M 72 18 L 82 28 L 28 82 L 18 72 Z" fill="#111113"/>
+    <path d="M 64 86 L 34 86 L 46 74 L 59 74 L 74 59 L 74 46 L 86 34 L 86 64 Z" fill="#111113"/>
+  </g>
 </svg>

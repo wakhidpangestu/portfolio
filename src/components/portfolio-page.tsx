@@ -187,13 +187,13 @@ export function PortfolioPage() {
               height={88}
               className="size-[88px] rounded-full object-cover ring-4 ring-white"
             />
-            <span className="absolute -right-3 -bottom-1 flex items-center gap-1 rounded-full bg-white py-0.5 pl-1 pr-2 text-[9px] font-medium text-[#1d1d1f] shadow-sm ring-1 ring-black/[0.06]">
+            <span className="absolute -right-3 -bottom-1 flex items-center gap-1 rounded-full bg-white py-0.5 pl-0.5 pr-2 text-[9px] font-medium text-[#1d1d1f] shadow-sm ring-1 ring-black/[0.06]">
               <img
                 src={PROFILE.avatarBadge.icon}
                 alt={PROFILE.avatarBadge.label}
                 width={14}
                 height={14}
-                className="size-3.5 shrink-0 rounded-full bg-white object-contain ring-1 ring-black/[0.06]"
+                className="size-3.5 shrink-0 rounded-full bg-white object-cover ring-1 ring-black/[0.06]"
               />
               {PROFILE.avatarBadge.label}
             </span>
@@ -372,11 +372,7 @@ export function PortfolioPage() {
                   alt={pillar.title}
                   width={40}
                   height={40}
-                  className={`size-10 shrink-0 rounded-xl bg-white ring-1 ring-black/[0.06] ${
-                    pillar.iconFit === "contain"
-                      ? "object-contain p-1.5"
-                      : "object-cover"
-                  }`}
+                  className="size-10 shrink-0 rounded-xl bg-white object-cover ring-1 ring-black/[0.06]"
                 />
                 <h3 className="font-semibold tracking-tight sm:pt-0.5">
                   {pillar.title}
@@ -803,7 +799,7 @@ export function PortfolioPage() {
                       key={skill}
                       className="inline-flex items-center gap-2 rounded-full bg-[#f5f5f7] py-1.5 pl-2 pr-3 text-sm font-medium text-[#1d1d1f] ring-1 ring-black/[0.03] transition hover:bg-[#ebebef]"
                     >
-                      <TechIcon name={skill} className="size-[18px] shrink-0" />
+                      <TechIcon name={skill} className="size-4 shrink-0" />
                       {skill}
                     </li>
                   ))}
@@ -903,7 +899,7 @@ export function PortfolioPage() {
                             alt=""
                             width={16}
                             height={16}
-                            className="size-4 rounded-[4px] object-contain"
+                            className="size-4 rounded-[4px] bg-white object-cover ring-1 ring-black/[0.06]"
                           />
                         )}
                         <span className="font-medium text-[#1d1d1f]">
