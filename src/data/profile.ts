@@ -209,6 +209,20 @@ export const PROFILE = {
           { text: "Led product strategy, UI/UX engineering, REST API integration, deployment, and end-to-end client operations." },
         ],
       ],
+      images: [
+        {
+          src: "/experience/zenlab-1.jpg",
+          alt: "ZenLab Studio Admin OS real-time dashboard on MacBook",
+        },
+        {
+          src: "/experience/zenlab-2.jpg",
+          alt: "Engineering workstation building ZenLab Studio web platform",
+        },
+        {
+          src: "/experience/zenlab-3.png",
+          alt: "ZenLab Studio production showcase and custom bio-link hub",
+        },
+      ],
       tech: ["TypeScript", "Next.js", "React", "Tailwind CSS", "Node.js", "Supabase", "PostgreSQL", "Gemini API", "Vercel"],
     },
     {
