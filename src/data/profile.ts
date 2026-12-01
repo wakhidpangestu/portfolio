@@ -132,7 +132,7 @@ export const PROFILE = {
         iconFit: "cover" as const,
         segments: [
           { text: "I am a software engineer with " },
-          { text: "more than three years of hands-on experience", bold: true },
+          { text: "more than two years of hands-on experience", bold: true },
           { text: " turning ideas into reliable digital products. As Founder & CTO of " },
           { text: "ZenLab Studio", icon: "/zenlab.svg", iconAlt: "ZenLab Studio", href: "https://zenlabstudio.biz.id" },
           { text: ", I build full-stack web apps, custom Admin OS dashboards, Gemini AI workflows, and real-time systems backed by Supabase and PostgreSQL." },
@@ -172,7 +172,7 @@ export const PROFILE = {
     stats: [
       { emoji: "🏆", value: "4x", label: "National top semifinals" },
       { emoji: "🎓", value: "10", label: "Verified credentials" },
-      { emoji: "🗓️", value: "3+", label: "Years building software" },
+      { emoji: "🗓️", value: "2+", label: "Years of experience" },
     ],
   },
   experiences: [
