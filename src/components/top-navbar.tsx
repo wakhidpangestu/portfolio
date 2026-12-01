@@ -18,7 +18,7 @@ const NAV_ITEMS: NavItem[] = [
   { id: "wins", href: "#wins", label: "Track Record", mobileLabel: "Record" },
 ];
 
-export function BottomNavbar() {
+export function TopNavbar() {
   const [activeId, setActiveId] = useState<string>("top");
 
   useEffect(() => {
@@ -29,12 +29,12 @@ export function BottomNavbar() {
         return;
       }
 
-      const viewportMid = scrollY + window.innerHeight * 0.35;
+      const viewportAnchor = scrollY + window.innerHeight * 0.3;
       let current = "top";
       for (const item of NAV_ITEMS) {
         const el = document.getElementById(item.id);
         if (!el) continue;
-        if (el.offsetTop <= viewportMid) {
+        if (el.offsetTop <= viewportAnchor) {
           current = item.id;
         }
       }
@@ -69,11 +69,8 @@ export function BottomNavbar() {
   };
 
   return (
-    <div className="pointer-events-none fixed inset-x-0 bottom-4 z-50 flex justify-center px-3 sm:bottom-6">
-      <nav
-        aria-label="Primary navigation"
-        className="pointer-events-auto flex w-fit max-w-full items-center gap-0.5 rounded-full bg-white/85 p-1.5 text-[13px] shadow-[0_8px_30px_rgba(0,0,0,0.08)] ring-1 ring-black/[0.08] backdrop-blur-xl sm:gap-1 sm:text-sm"
-      >
+    <header className="sticky top-4 z-50 mx-auto flex w-fit max-w-full items-center gap-0.5 rounded-full bg-white/80 p-1.5 text-[13px] ring-1 ring-black/[0.06] backdrop-blur-xl sm:gap-1 sm:text-sm">
+      <nav aria-label="Primary navigation" className="flex items-center gap-0.5 sm:gap-1">
         {NAV_ITEMS.map((item) => {
           const isActive = activeId === item.id;
           return (
@@ -82,7 +79,7 @@ export function BottomNavbar() {
               href={item.href}
               onClick={(e) => handleNavClick(e, item)}
               aria-current={isActive ? "page" : undefined}
-              className={`relative cursor-pointer whitespace-nowrap rounded-full px-2.5 py-1.5 font-medium transition-colors min-[360px]:px-3 sm:px-3.5 ${
+              className={`relative cursor-pointer whitespace-nowrap rounded-full px-2 py-1.5 font-medium transition-colors min-[360px]:px-2.5 sm:px-3 ${
                 isActive
                   ? "text-white"
                   : "text-[#6e6e73] hover:text-[#1d1d1f]"
@@ -90,7 +87,7 @@ export function BottomNavbar() {
             >
               {isActive && (
                 <motion.span
-                  layoutId="bottom-nav-pill"
+                  layoutId="top-nav-pill"
                   transition={{ type: "spring", stiffness: 420, damping: 34 }}
                   className="absolute inset-0 rounded-full bg-[#1d1d1f]"
                 />
@@ -101,6 +98,6 @@ export function BottomNavbar() {
           );
         })}
       </nav>
-    </div>
+    </header>
   );
 }

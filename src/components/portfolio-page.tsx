@@ -1,6 +1,6 @@
 "use client";
 
-import { BottomNavbar } from "@/components/bottom-navbar";
+import { TopNavbar } from "@/components/top-navbar";
 import { TechIcon } from "@/components/tech-icon";
 import {
   PROFILE,
@@ -169,12 +169,15 @@ export function PortfolioPage() {
   const visibleProjects = PROFILE.projects;
 
   return (
-    <div className="min-h-screen bg-[#f5f5f7] px-4 pt-4 pb-24 text-[#1d1d1f] sm:pb-28">
+    <div className="min-h-screen bg-[#f5f5f7] px-4 pt-4 text-[#1d1d1f]">
+      {/* FLOATING TOP PILL NAVBAR */}
+      <TopNavbar />
+
       <main className="mx-auto flex max-w-[760px] flex-col gap-4">
         {/* HERO SECTION */}
         <section
           id="top"
-          className="flex flex-col items-center pt-12 text-center sm:pt-20"
+          className="flex flex-col items-center pt-16 text-center sm:pt-24"
         >
           <div className="relative">
             <img
@@ -332,7 +335,7 @@ export function PortfolioPage() {
         {/* ABOUT ME */}
         <section
           id="about"
-          className="scroll-mt-10 rounded-[28px] bg-white px-5 py-7 ring-1 ring-black/[0.04] sm:rounded-[32px] sm:p-10"
+          className="scroll-mt-24 rounded-[28px] bg-white px-5 py-7 ring-1 ring-black/[0.04] sm:rounded-[32px] sm:p-10"
         >
           <div className="mb-8 text-center">
             <SectionBadge
@@ -409,7 +412,7 @@ export function PortfolioPage() {
         {/* EXPERIENCE */}
         <section
           id="experience"
-          className="scroll-mt-10 rounded-[28px] bg-white px-5 py-7 ring-1 ring-black/[0.04] sm:rounded-[32px] sm:p-10"
+          className="scroll-mt-24 rounded-[28px] bg-white px-5 py-7 ring-1 ring-black/[0.04] sm:rounded-[32px] sm:p-10"
         >
           <div className="mb-8 text-center">
             <SectionBadge
@@ -497,7 +500,7 @@ export function PortfolioPage() {
         {/* PROJECTS */}
         <section
           id="projects"
-          className="scroll-mt-10 rounded-[28px] bg-white px-5 py-7 ring-1 ring-black/[0.04] sm:rounded-[32px] sm:p-10"
+          className="scroll-mt-24 rounded-[28px] bg-white px-5 py-7 ring-1 ring-black/[0.04] sm:rounded-[32px] sm:p-10"
         >
           <div className="mb-8 text-center">
             <SectionBadge
@@ -571,7 +574,7 @@ export function PortfolioPage() {
         {/* TRACK RECORD */}
         <section
           id="wins"
-          className="scroll-mt-10 rounded-[28px] bg-white px-5 py-7 ring-1 ring-black/[0.04] sm:rounded-[32px] sm:p-10"
+          className="scroll-mt-24 rounded-[28px] bg-white px-5 py-7 ring-1 ring-black/[0.04] sm:rounded-[32px] sm:p-10"
         >
           <div className="mb-8 text-center">
             <SectionBadge
@@ -762,7 +765,7 @@ export function PortfolioPage() {
         {/* SKILLS */}
         <section
           id="skills"
-          className="scroll-mt-10 rounded-[28px] bg-white px-5 py-7 ring-1 ring-black/[0.04] sm:rounded-[32px] sm:p-10"
+          className="scroll-mt-24 rounded-[28px] bg-white px-5 py-7 ring-1 ring-black/[0.04] sm:rounded-[32px] sm:p-10"
         >
           <div className="mb-8 text-center">
             <SectionBadge
@@ -813,7 +816,7 @@ export function PortfolioPage() {
         {/* EDUCATION */}
         <section
           id="education"
-          className="scroll-mt-10 rounded-[28px] bg-white px-5 py-7 ring-1 ring-black/[0.04] sm:rounded-[32px] sm:p-10"
+          className="scroll-mt-24 rounded-[28px] bg-white px-5 py-7 ring-1 ring-black/[0.04] sm:rounded-[32px] sm:p-10"
         >
           <div className="mb-8 text-center">
             <SectionBadge
@@ -921,7 +924,7 @@ export function PortfolioPage() {
         {/* OPEN TO FREELANCE CTA */}
         <section
           id="contact"
-          className="scroll-mt-10 rounded-[28px] bg-white px-5 py-7 text-center ring-1 ring-black/[0.04] sm:rounded-[32px] sm:p-10"
+          className="scroll-mt-24 rounded-[28px] bg-white px-5 py-7 text-center ring-1 ring-black/[0.04] sm:rounded-[32px] sm:p-10"
         >
           <span className="inline-flex items-center gap-2 rounded-full bg-[#1d1d1f] px-3 py-1 text-xs font-medium text-white">
             <svg
@@ -985,9 +988,6 @@ export function PortfolioPage() {
           </p>
         </footer>
       </main>
-
-      {/* FLOATING BOTTOM PILL NAVBAR */}
-      <BottomNavbar />
 
       {/* PROJECT DETAIL MODAL */}
       <AnimatePresence>
