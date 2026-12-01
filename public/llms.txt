@@ -19,19 +19,16 @@
 - **Dicoding Community Network UNINDRA** - Technical Mentor, AI Engineer Path (November 2025 - May 2026)
   - Mentored learners in Python, AI/ML fundamentals, LLMs, RAG, AI Agents, and LangChain; Speaker for Breaking Into Data & AI (January 2026).
 - **Freelance Software Engineer** - Full-Stack & Frontend Developer (May 2024 - Present)
-  - Built responsive web apps, booking showcases, and custom CMS platforms with React, Next.js, TypeScript, Node.js, PHP, PostgreSQL, Vercel, and AWS.
-- **CV. Fenta Mitra Teknologi** - IT Support Technician (January 2023 - May 2023)
-  - Installed and configured Windows across 30+ workstations, Active Directory support, networking, and preventive maintenance.
+  - Engineered independent client full-stack architectures, custom CMS platforms, REST APIs, unit testing, and cloud deployments on Vercel and AWS.
 
-## Selected Projects & Competitions
+## Flagship Projects
 
-- **ZenLab Studio** - https://zenlabstudio.biz.id
+- **ZenLab Studio** - Production SaaS studio platform, Admin OS, Gemini AI assistant & Supabase Realtime CRM | https://zenlabstudio.biz.id (Bio-Link Hub: https://link.zenlabstudio.biz.id)
 - **ZAP (Zero Answer Policy)** - LOGICODIX 2026 · #10 Top Semifinalist | https://chatzap.web.id | https://github.com/wakhidpangestu/ZAP
 - **Zaky** - UINIC 8.0 · #9 Top Semifinalist | https://zakyapp.vercel.app | https://github.com/wakhidpangestu/zaky
 - **Guyub** - GDGoC ITB STACK 2026 · Top Semifinalist | https://guyubapp.web.id | https://github.com/wakhidpangestu/guyub
-- **Pandu** - ETHJKT Hackathon 2026 · #12 Placement | https://www.panduweb3.my.id | https://github.com/PANDUWEB3/pandu
 - **R303 (JUDOLRADAR OS)** - IMPHNEN Hackathon Anti-Judol | https://github.com/wakhidpangestu/R303
-- **SAWARGA (Tim Katalis)** - AIRIMPACT 2026 Proposal (UNINDRA x UNJ)
+- **Pandu** - ETHJKT Hackathon 2026 · #12 Placement | https://www.panduweb3.my.id | https://github.com/PANDUWEB3/pandu
 
 ## Education
 

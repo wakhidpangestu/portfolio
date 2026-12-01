@@ -112,7 +112,6 @@ export const PROFILE = {
     { name: "LOGICODIX 2026", src: "/logicodix.png", fit: "contain" as const },
     { name: "UINIC 8.0", src: "/uinic.png", fit: "contain" as const },
     { name: "ETHJKT Hackathon", src: "/ethjkt.png", fit: "contain" as const },
-    { name: "SAWARGA", src: "/sawarga.svg", fit: "cover" as const },
     { name: "Teknify.id", src: "/teknify.svg", fit: "contain" as const },
   ],
   workedIn: [
@@ -122,7 +121,6 @@ export const PROFILE = {
     { name: "Ethereum Jakarta", logo: "/ethjkt.png", fit: "contain" as const },
     { name: "GDGoC ITB", logo: "/gdg.svg", fit: "contain" as const },
     { name: "UNINDRA", logo: "/unindra.png", fit: "contain" as const },
-    { name: "CV. Fenta Mitra Teknologi", logo: "/fenta.svg", fit: "cover" as const },
   ],
   about: {
     heading: "Building full-stack, AI, and Web3 products",
@@ -242,39 +240,18 @@ export const PROFILE = {
       logoFit: "cover",
       bullets: [
         [
-          { text: "Built responsive " },
-          { text: "landing pages, company profile sites, booking showcases, and custom CMS platforms", bold: true },
-          { text: " with React (Hooks), Next.js, TypeScript, Tailwind CSS, and SCSS/SASS." },
+          { text: "Engineered independent client " },
+          { text: "full-stack web architectures, custom CMS platforms, and interactive booking showcases", bold: true },
+          { text: " using React (Hooks), Next.js, TypeScript, Tailwind CSS, and SCSS/SASS." },
         ],
         [
-          { text: "Integrated RESTful APIs with Node.js, PHP, and SQL/PostgreSQL backends, managing Git workflows, unit testing, and cloud deployments on Vercel and AWS." },
+          { text: "Designed and integrated RESTful APIs with Node.js, PHP, and PostgreSQL/SQL backends alongside automated unit testing and Git release workflows." },
         ],
         [
-          { text: "Managed client discovery, scoping, iterative delivery, and ongoing maintenance independently." },
+          { text: "Managed cloud deployments, performance tuning, and technical troubleshooting on Vercel and AWS from initial scoping through production handover." },
         ],
       ],
       tech: ["TypeScript", "React", "Next.js", "Node.js", "PHP", "PostgreSQL", "SCSS/SASS", "Git", "Vercel", "AWS"],
-    },
-    {
-      company: "CV. Fenta Mitra Teknologi",
-      role: "IT Support Technician",
-      period: "Jan 2023 - May 2023",
-      logo: "/fenta.svg",
-      logoFit: "cover",
-      bullets: [
-        [
-          { text: "Installed and configured Windows operating systems across " },
-          { text: "30+ organizational workstations", bold: true },
-          { text: " and executed preventive maintenance checks." },
-        ],
-        [
-          { text: "Diagnosed and resolved hardware, software, local network, printer, and peripheral connectivity issues." },
-        ],
-        [
-          { text: "Assisted with Active Directory user account management, OS deployments, software updates, and support documentation." },
-        ],
-      ],
-      tech: ["Linux", "MikroTik", "Git"],
     },
   ] as ExperienceItem[],
   projects: [
@@ -283,7 +260,7 @@ export const PROFILE = {
       name: "ZenLab Studio",
       tagline: "SaaS studio platform, Admin OS, Gemini AI & Realtime CRM.",
       description:
-        "Official production platform for ZenLab Studio featuring an editorial agency storefront, internal Admin OS, Ask AI Gemini assistant, live Google Calendar sync, and Supabase Realtime lead & proposal pipelines.",
+        "Official production platform for ZenLab Studio featuring an editorial agency storefront, internal Admin OS, Ask AI Gemini assistant, live Google Calendar sync, Supabase Realtime lead & proposal pipelines, and a companion monochrome bio-link hub at link.zenlabstudio.biz.id.",
       icon: "/zenlab.svg",
       iconFit: "cover",
       badge: "Production Live",
@@ -330,19 +307,6 @@ export const PROFILE = {
       tags: ["Flutter", "Dart", "Firebase", "Cloud Functions", "Firestore"],
     },
     {
-      id: "pandu",
-      name: "Pandu",
-      tagline: "Web3 real-world asset (RWA) rails on Ethereum.",
-      description:
-        "A Web3 real-world asset (RWA) prototype built during ETHJKT exploring how onchain rails can make real-world assets more accessible, transparent, and composable.",
-      icon: "/pandu.svg",
-      iconFit: "contain",
-      badge: "ETHJKT Hackathon 2026 · #12",
-      website: "https://www.panduweb3.my.id",
-      github: "https://github.com/PANDUWEB3/pandu",
-      tags: ["Web3", "RWA", "Solidity", "Viem", "Ethereum"],
-    },
-    {
       id: "r303",
       name: "R303 (JUDOLRADAR OS)",
       tagline: "Passive OSINT radar & 3D syndicate graph for anti-judol.",
@@ -355,75 +319,17 @@ export const PROFILE = {
       tags: ["Python", "SQLite WAL", "WebGL", "OSINT", "Scrapling"],
     },
     {
-      id: "zenlab-link",
-      name: "ZenLab Bio-Link Hub",
-      tagline: "Monochrome branded bio-link and studio catalog hub.",
+      id: "pandu",
+      name: "Pandu",
+      tagline: "Web3 real-world asset (RWA) rails on Ethereum.",
       description:
-        "Clean monochrome bio-link and package catalog hub deployed at link.zenlabstudio.biz.id, built as a fast, zero-bloat alternative to generic link aggregators for studio clients.",
-      icon: "/zenlab.svg",
-      iconFit: "cover",
-      badge: "Production Live",
-      website: "https://link.zenlabstudio.biz.id",
-      tags: ["Next.js", "TypeScript", "Tailwind CSS", "Vercel"],
-    },
-    {
-      id: "siperdi",
-      name: "SiPerdi",
-      tagline: "Smart digital attendance PWA with Face ID & Neural OCR.",
-      description:
-        "Smart digital presence system featuring Face Recognition, Barcode Scanning, and Neural OCR student ID registration, built with React and Supabase and optimized for iOS PWA.",
-      icon: "/siperdi.svg",
-      iconFit: "cover",
-      website: "https://siperdi.vercel.app",
-      github: "https://github.com/wakhidpangestu/SiPerdi",
-      tags: ["React", "JavaScript", "Supabase", "Face Recognition", "PWA"],
-    },
-    {
-      id: "bitnode",
-      name: "Bitnode",
-      tagline: "Hybrid decentralized P2P encrypted file vault.",
-      description:
-        "Hybrid decentralized file transfer and vault system enabling secure peer-to-peer data exchange over both internet and offline local networks using chunked transfers and end-to-end encryption.",
-      icon: "/bitnode.svg",
-      iconFit: "cover",
-      github: "https://github.com/wakhidpangestu/Bitnode",
-      tags: ["TypeScript", "P2P", "Encryption", "Offline-First"],
-    },
-    {
-      id: "kalku-app",
-      name: "Kalku App",
-      tagline: "Engineering calculator for desktop & web with PV/TS charts.",
-      description:
-        "Modern engineering calculator built with Vite, React, and Electron supporting kinematics, ideal gas, calorimetry, Carnot efficiency, PV/TS diagrams, data export, and Windows desktop builds.",
-      icon: "/kalku.svg",
-      iconFit: "cover",
-      website: "https://kalku-app.vercel.app",
-      github: "https://github.com/wakhidpangestu/Kalku-App",
-      tags: ["TypeScript", "React", "Electron", "Vite"],
-    },
-    {
-      id: "tong-hee-love",
-      name: "Tong Hee Love",
-      tagline: "Next.js digital storefront for Bandung culinary UMKM.",
-      description:
-        "Modern Next.js web storefront and ordering experience crafted to digitize Tong Hee Love, a Bandung culinary UMKM operating since 1998.",
-      icon: "/tongheelove.svg",
-      iconFit: "cover",
-      website: "https://tongheelove.vercel.app",
-      github: "https://github.com/wakhidpangestu/WebsiteUMKM-ITsDay",
-      tags: ["Next.js", "TypeScript", "Tailwind CSS"],
-    },
-    {
-      id: "sawarga",
-      name: "SAWARGA (Tim Katalis)",
-      tagline: "Community air quality IoT & waste-to-value system.",
-      description:
-        "AIRIMPACT 2026 cross-campus proposal (UNINDRA x UNJ) combining PMS5003 + DHT22 air quality monitoring with community organic and recyclable waste valorization in Bojong Gede, Bogor.",
-      icon: "/sawarga.svg",
-      iconFit: "cover",
-      badge: "AIRIMPACT 2026 Proposal",
-      github: "https://github.com/wakhidpangestu",
-      tags: ["IoT", "PMS5003", "Environmental Data", "Community System"],
+        "A Web3 real-world asset (RWA) prototype built during ETHJKT exploring how onchain rails can make real-world assets more accessible, transparent, and composable.",
+      icon: "/pandu.svg",
+      iconFit: "contain",
+      badge: "ETHJKT Hackathon 2026 · #12",
+      website: "https://www.panduweb3.my.id",
+      github: "https://github.com/PANDUWEB3/pandu",
+      tags: ["Web3", "RWA", "Solidity", "Viem", "Ethereum"],
     },
   ] as ProjectItem[],
   competitions: [
