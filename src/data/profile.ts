@@ -246,6 +246,16 @@ export const PROFILE = {
           { text: "Collaborated with fellow mentors and organizers to shape technical sessions, hands-on projects, and community learning programs." },
         ],
       ],
+      images: [
+        {
+          src: "/experience/dicoding-speaker.jpg",
+          alt: "Speaker certificate for Breaking Into Data & AI (AI Engineer Path, Jan 2026) at Dicoding Community Network UNINDRA",
+        },
+        {
+          src: "/experience/dicoding-builder.jpg",
+          alt: "Community Builder Certificate of Appreciation (Nov 2025) from Dicoding Community Network UNINDRA",
+        },
+      ],
       tech: ["Python", "LLMs", "RAG", "AI Agents", "LangChain", "REST APIs"],
     },
     {
