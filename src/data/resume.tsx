@@ -139,7 +139,7 @@ export const DATA = {
       title: "ETHJKT Hackathon",
       location: "Jakarta, Indonesia",
       dates: "#12 · Ethereum Jakarta · 2026",
-      logoUrl: "/ethjkt.png",
+      logoUrl: "/ethjkt.jpg",
       description:
         "Built Pandu, a Web3 RWA project, alongside other Indonesian builders. The weekend was a focused sprint of product thinking, rapid prototyping, and sharing ideas with the local Ethereum community.",
       github: "https://github.com/wakhidpangestu",
