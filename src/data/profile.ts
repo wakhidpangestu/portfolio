@@ -121,6 +121,7 @@ export const PROFILE = {
     { name: "Ethereum Jakarta", logo: "/ethjkt.png", fit: "contain" as const },
     { name: "GDGoC ITB", logo: "/gdg.svg", fit: "contain" as const },
     { name: "UNINDRA", logo: "/unindra.png", fit: "contain" as const },
+    { name: "CV. Fenta Mitra Teknologi", logo: "/fenta.svg", fit: "cover" as const },
   ],
   about: {
     heading: "Building full-stack, AI, and Web3 products",
@@ -233,25 +234,25 @@ export const PROFILE = {
       tech: ["Python", "LLMs", "RAG", "AI Agents", "LangChain", "REST APIs"],
     },
     {
-      company: "Freelance Software Engineer",
-      role: "Full-Stack & Frontend Developer",
-      period: "May 2024 - Present",
-      logo: "/freelance.svg",
+      company: "CV. Fenta Mitra Teknologi",
+      role: "IT Support Technician",
+      period: "Jan 2023 - May 2023",
+      logo: "/fenta.svg",
       logoFit: "cover",
       bullets: [
         [
-          { text: "Engineered independent client " },
-          { text: "full-stack web architectures, custom CMS platforms, and interactive booking showcases", bold: true },
-          { text: " using React (Hooks), Next.js, TypeScript, Tailwind CSS, and SCSS/SASS." },
+          { text: "Installed and configured Windows operating systems across " },
+          { text: "30+ organizational workstations", bold: true },
+          { text: " and executed preventive maintenance and system health checks." },
         ],
         [
-          { text: "Designed and integrated RESTful APIs with Node.js, PHP, and PostgreSQL/SQL backends alongside automated unit testing and Git release workflows." },
+          { text: "Diagnosed and resolved hardware, software, local network, printer, and peripheral connectivity issues to maintain workstation uptime." },
         ],
         [
-          { text: "Managed cloud deployments, performance tuning, and technical troubleshooting on Vercel and AWS from initial scoping through production handover." },
+          { text: "Assisted with Active Directory user account administration, OS deployments, software updates, and technical support documentation." },
         ],
       ],
-      tech: ["TypeScript", "React", "Next.js", "Node.js", "PHP", "PostgreSQL", "SCSS/SASS", "Git", "Vercel", "AWS"],
+      tech: ["Linux", "MikroTik", "Git"],
     },
   ] as ExperienceItem[],
   projects: [

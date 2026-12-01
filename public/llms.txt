@@ -18,8 +18,8 @@
   - Branded bio-link hub (`link.zenlabstudio.biz.id`) and hardware services division via **Teknify.id**.
 - **Dicoding Community Network UNINDRA** - Technical Mentor, AI Engineer Path (November 2025 - May 2026)
   - Mentored learners in Python, AI/ML fundamentals, LLMs, RAG, AI Agents, and LangChain; Speaker for Breaking Into Data & AI (January 2026).
-- **Freelance Software Engineer** - Full-Stack & Frontend Developer (May 2024 - Present)
-  - Engineered independent client full-stack architectures, custom CMS platforms, REST APIs, unit testing, and cloud deployments on Vercel and AWS.
+- **CV. Fenta Mitra Teknologi** - IT Support Technician (January 2023 - May 2023)
+  - Installed and configured Windows across 30+ organizational workstations, Active Directory account support, local network troubleshooting, and preventive maintenance.
 
 ## Flagship Projects
 

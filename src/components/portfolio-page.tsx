@@ -306,7 +306,7 @@ export function PortfolioPage() {
           <p className="text-center text-xs font-medium uppercase tracking-[0.14em] text-[#86868b]">
             Where I&apos;ve worked &amp; built
           </p>
-          <div className="mx-auto mt-5 flex max-w-[560px] flex-wrap justify-center gap-x-7 gap-y-4">
+          <div className="mx-auto mt-5 flex max-w-[680px] flex-wrap justify-center gap-x-7 gap-y-4">
             {PROFILE.workedIn.map((org) => (
               <div
                 key={org.name}
