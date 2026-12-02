@@ -23,6 +23,7 @@
 
 ## Flagship Projects
 
+- **Vantage** - 2026 Bittensor Global Hackathon · Track 1: Build a Subnet (In Progress) | https://github.com/wakhidpangestu/vantage-subnet
 - **ZenLab Studio** - Production SaaS studio platform, Admin OS, Gemini AI assistant & Supabase Realtime CRM | https://zenlabstudio.biz.id (Bio-Link Hub: https://link.zenlabstudio.biz.id)
 - **ZAP (Zero Answer Policy)** - LOGICODIX 2026 · #10 Top Semifinalist | https://chatzap.web.id | https://github.com/wakhidpangestu/ZAP
 - **Zaky** - UINIC 8.0 · #9 Top Semifinalist | https://zakyapp.vercel.app | https://github.com/wakhidpangestu/zaky

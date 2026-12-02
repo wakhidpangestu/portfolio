@@ -54,7 +54,7 @@ export const DATA = {
     },
     {
       title: "Web3 & AI",
-      skills: ["Solidity", "Viem", "AI Agents"],
+      skills: ["Bittensor", "Solidity", "Viem", "AI Agents"],
     },
   ],
   web3Highlights: [
@@ -66,6 +66,15 @@ export const DATA = {
     },
   ],
   projects: [
+    {
+      title: "Vantage",
+      dates: "2026 Bittensor Global Hackathon · Track 1 (In Progress)",
+      description:
+        "Decentralized geo-vantage cybersecurity subnet on Bittensor detecting geo-cloaked Web3 drainers and phishing kits through Hard Gate incentives, /24 Sybil resistance, and multi-region verification.",
+      tags: ["Python", "Bittensor", "Playwright", "EVM ABI", "FastAPI", "Next.js"],
+      image: "/vantage.svg",
+      github: "https://github.com/wakhidpangestu/vantage-subnet",
+    },
     {
       title: "ZAP (Zero Answer Policy)",
       dates: "LOGICODIX 2026 · #10 Top Semifinalist",
@@ -108,6 +117,15 @@ export const DATA = {
     },
   ],
   hackathons: [
+    {
+      title: "2026 Bittensor Global Hackathon",
+      location: "Global (Online)",
+      dates: "Track 1: Build a Subnet (In Progress) · 2026 - 2027",
+      logoUrl: "/hackquest.svg",
+      description:
+        "Building Vantage, an adversarial geo-vantage threat and anti-cloaking cybersecurity subnet on Bittensor (Track 1) featuring Hard Gate rewards, /24 Sybil defense, and pre-click drainer intelligence.",
+      github: "https://github.com/wakhidpangestu/vantage-subnet",
+    },
     {
       title: "GDGoC ITB STACK 2026",
       location: "Bandung, Indonesia",

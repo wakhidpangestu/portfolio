@@ -110,6 +110,7 @@ export const PROFILE = {
     { name: "Guyub", src: "/guyub.svg", fit: "cover" as const },
     { name: "Pandu Web3", src: "/pandu.svg", fit: "cover" as const },
     { name: "R303 (JUDOLRADAR OS)", src: "/r303.svg", fit: "cover" as const },
+    { name: "Vantage (Bittensor)", src: "/vantage.svg", fit: "cover" as const },
     { name: "LOGICODIX 2026", src: "/logicodix.png", fit: "contain" as const },
     { name: "UINIC 8.0", src: "/uinic.svg", fit: "cover" as const },
     { name: "ETHJKT Hackathon", src: "/ethjkt.jpg", fit: "cover" as const },
@@ -359,6 +360,18 @@ export const PROFILE = {
       tags: ["Python", "SQLite WAL", "WebGL", "OSINT", "Scrapling"],
     },
     {
+      id: "vantage",
+      name: "Vantage",
+      tagline: "Geo-vantage anti-cloaking & drainer intel subnet on Bittensor.",
+      description:
+        "Decentralized cybersecurity subnet for 2026 Bittensor Global Hackathon (Track 1) detecting geo-cloaked Web3 drainers and phishing kits via Hard Gate incentives, /24 Sybil resistance, and multi-region verification.",
+      icon: "/vantage.svg",
+      iconFit: "cover",
+      badge: "2026 Bittensor Global Hackathon (In Progress)",
+      github: "https://github.com/wakhidpangestu/vantage-subnet",
+      tags: ["Python", "Bittensor", "Playwright", "EVM ABI", "FastAPI", "Next.js"],
+    },
+    {
       id: "pandu",
       name: "Pandu",
       tagline: "Web3 real-world asset (RWA) rails on Ethereum.",
@@ -373,6 +386,14 @@ export const PROFILE = {
     },
   ] as ProjectItem[],
   competitions: [
+    {
+      title: "2026 Bittensor Global Hackathon",
+      placement: "Track 1: Build a Subnet (In Progress)",
+      project: "Vantage",
+      href: "https://github.com/wakhidpangestu/vantage-subnet",
+      logo: "/hackquest.svg",
+      logoFit: "cover",
+    },
     {
       title: "GDGoC ITB STACK 2026",
       placement: "Top Semifinalist · Bandung",
@@ -518,7 +539,7 @@ export const PROFILE = {
     },
     {
       category: "Web3 & Systems",
-      items: ["Ethereum / EVM", "Viem", "Smart Contracts", "Ed25519"],
+      items: ["Bittensor", "Ethereum / EVM", "Viem", "Smart Contracts", "Ed25519"],
     },
     {
       category: "DevOps & Cloud",
