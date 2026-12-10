@@ -200,7 +200,7 @@ export const PROFILE = {
           { text: "Admin OS", bold: true },
           { text: ", an " },
           { text: "Ask AI Gemini assistant", bold: true },
-          { text: ", and real-time pipelines using Next.js, TypeScript, Supabase Realtime, and Vercel." },
+          { text: ", and automated proposal and demo pipelines using Next.js, TypeScript, Supabase Postgres 17 + RLS, Supabase Realtime, and Vercel." },
         ],
         [
           { text: "Launched a minimalist branded bio-link hub (" },
