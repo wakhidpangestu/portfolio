@@ -68,12 +68,13 @@ export const DATA = {
   projects: [
     {
       title: "Vantage",
-      dates: "2026 Bittensor Global Hackathon · Track 1 (In Progress)",
+      dates: "2026 Bittensor Global Hackathon · Track 1 (NetUID 682)",
       description:
-        "Decentralized geo-vantage cybersecurity subnet on Bittensor detecting geo-cloaked Web3 drainers and phishing kits through Hard Gate incentives, /24 Sybil resistance, and multi-region verification.",
-      tags: ["Python", "Bittensor", "Playwright", "EVM ABI", "FastAPI", "Next.js"],
+        "Decentralized cybersecurity subnet on Bittensor (NetUID 682) pairing a Hybrid Rust-First Runtime (tokio, axum, ML-DSA-65 PQC) and Python Bittensor v11 CRv3/Yuma3 bridge with a Playwright browser sandbox, Foundry EVM registry, and Chrome MV3 pre-click wallet guard.",
+      tags: ["Rust", "Python", "Bittensor", "Playwright", "Solidity", "Next.js"],
       image: "/vantage.svg",
       github: "https://github.com/wakhidpangestu/vantage-subnet",
+      website: "https://vantage-subnet.vercel.app",
     },
     {
       title: "ZAP (Zero Answer Policy)",
@@ -97,9 +98,9 @@ export const DATA = {
     },
     {
       title: "Guyub",
-      dates: "GDGoC ITB STACK 2026 · Top Semifinalist (In Progress)",
+      dates: "GDGoC ITB STACK 2026 · Top 20 Best Project & Top Semifinalist",
       description:
-        "All-in-one event operations platform for communities and campus organizations-unifying admin, organizer, committee, and attendee workflows in a single Flutter Web & Firebase application.",
+        "All-in-one event operations platform for communities and campus organizations unifying admin, organizer, committee, and attendee workflows in a single Flutter Web & Firebase application. Top 20 Best Project and Top Semifinalist at GDGoC ITB STACK 2026.",
       tags: ["Flutter", "Dart", "Firebase", "Cloud Functions", "Firestore"],
       image: "/guyub.svg",
       github: "https://github.com/wakhidpangestu/guyub",
@@ -129,11 +130,20 @@ export const DATA = {
     {
       title: "GDGoC ITB STACK 2026",
       location: "Bandung, Indonesia",
-      dates: "Top Semifinalist (In Progress) · 2026",
+      dates: "Top 20 Best Project · Top Semifinalist · 2026",
       logoUrl: "/gdg.svg",
       description:
-        "Building Guyub, an all-in-one event operations platform for communities and campus organizations using Flutter Web and Firebase. Currently advancing as a Top Semifinalist.",
+        "Built Guyub, an all-in-one event operations platform for communities and campus organizations using Flutter Web and Firebase, earning Top 20 Best Project and Top Semifinalist.",
       github: "https://github.com/wakhidpangestu/guyub",
+    },
+    {
+      title: "IMPHNEN Hackathon 303",
+      location: "Indonesia (Online)",
+      dates: "Top Final #7 (Fase 2, Skor 414,7) · Only Solo in Top 10 · Final Pending",
+      logoUrl: "/imphnen.png",
+      description:
+        "Built R303 (JUDOLRADAR OS), a passive cyber OSINT and anti-judol workbench indexing 1.88M+ TrustPositif domains. Ranked #7 in Fase 2 (414.7) as the only solo entry in the Top 10 of 40 advancing teams; final winner announcement pending.",
+      github: "https://github.com/wakhidpangestu/R303",
     },
     {
       title: "LOGICODIX 2026",

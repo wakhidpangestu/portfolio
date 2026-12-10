@@ -163,6 +163,23 @@ export function TechIcon({
     );
   }
 
+  if (name === "Bittensor") {
+    return (
+      <svg viewBox="0 0 24 24" className={className} fill="none" aria-hidden="true">
+        <g transform="translate(2.5 2.5) scale(0.92)">
+          <path
+            fill="#1D1D1F"
+            d="M12.53 17.783v-9.08a4.144 4.144 0 0 0-4.14-4.117v14.511a3.8 3.8 0 0 0 3.96 3.841 4.28 4.28 0 0 0 2.816-.816c-2.39-.253-2.635-1.693-2.635-4.339"
+          />
+          <path
+            fill="#1D1D1F"
+            d="M3.775.787A3.8 3.8 0 0 0 0 4.587h16.893a3.8 3.8 0 0 0 3.775-3.8z"
+          />
+        </g>
+      </svg>
+    );
+  }
+
   if (name === "Ethereum / EVM") {
     return (
       <svg viewBox="0 0 24 24" className={className} fill="none" aria-hidden="true">

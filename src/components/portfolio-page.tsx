@@ -22,7 +22,7 @@ function RichSegments({ segments }: { segments: RichTextSegment[] }) {
                 alt={seg.iconAlt ?? ""}
                 width={18}
                 height={18}
-                className="mx-0.5 inline-block size-[1.1em] -translate-y-px rounded-[4px] bg-white object-cover align-middle"
+                className="ml-0.5 mr-1 inline-block size-[1.1em] -translate-y-px rounded-[4px] bg-white object-contain align-middle"
               />
             )}
             {seg.text}
@@ -266,10 +266,14 @@ export function PortfolioPage() {
                         alt={logo.name}
                         width={44}
                         height={44}
-                        className={`size-11 shrink-0 rounded-xl bg-white ring-1 ring-black/[0.06] ${
-                          logo.fit === "contain"
-                            ? "object-contain p-1.5"
-                            : "object-cover"
+                        className={`size-11 shrink-0 ${
+                          "plain" in logo && logo.plain
+                            ? "object-contain p-0.5"
+                            : `rounded-xl bg-white ring-1 ring-black/[0.06] ${
+                                logo.fit === "contain"
+                                  ? "object-contain p-1.5"
+                                  : "object-cover"
+                              }`
                         }`}
                       />
                     </div>
@@ -379,7 +383,11 @@ export function PortfolioPage() {
                   alt={pillar.title}
                   width={40}
                   height={40}
-                  className="size-10 shrink-0 rounded-xl bg-white object-cover ring-1 ring-black/[0.06]"
+                  className={`size-10 shrink-0 rounded-xl bg-white ring-1 ring-black/[0.06] ${
+                    pillar.iconFit === "contain"
+                      ? "object-contain p-1.5"
+                      : "object-cover"
+                  }`}
                 />
                 <h3 className="font-semibold tracking-tight sm:pt-0.5">
                   {pillar.title}
@@ -565,10 +573,14 @@ export function PortfolioPage() {
                     alt={project.name}
                     width={36}
                     height={36}
-                    className={`size-9 shrink-0 rounded-xl bg-white ring-1 ring-black/[0.06] ${
-                      project.iconFit === "contain"
-                        ? "object-contain p-1"
-                        : "object-cover"
+                    className={`size-9 shrink-0 ${
+                      project.iconPlain
+                        ? "object-contain"
+                        : `rounded-xl bg-white ring-1 ring-black/[0.06] ${
+                            project.iconFit === "contain"
+                              ? "object-contain p-1"
+                              : "object-cover"
+                          }`
                     }`}
                   />
                   <div className="min-w-0 flex-1">
@@ -1043,10 +1055,14 @@ export function PortfolioPage() {
                     alt={selectedProject.name}
                     width={44}
                     height={44}
-                    className={`size-11 shrink-0 rounded-xl bg-white ring-1 ring-black/[0.06] ${
-                      selectedProject.iconFit === "contain"
-                        ? "object-contain p-1.5"
-                        : "object-cover"
+                    className={`size-11 shrink-0 ${
+                      selectedProject.iconPlain
+                        ? "object-contain"
+                        : `rounded-xl bg-white ring-1 ring-black/[0.06] ${
+                            selectedProject.iconFit === "contain"
+                              ? "object-contain p-1.5"
+                              : "object-cover"
+                          }`
                     }`}
                   />
                   <div>

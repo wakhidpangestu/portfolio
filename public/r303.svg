@@ -1,26 +1,23 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <defs>
-    <linearGradient id="r303-sweep" x1="32" y1="32" x2="48" y2="16" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#2DD4BF" stop-opacity="0.06"/>
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0.45"/>
-    </linearGradient>
-    <linearGradient id="r303-beam" x1="32" y1="32" x2="45.5" y2="18.5" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#2DD4BF"/>
-    </linearGradient>
-  </defs>
-  <rect width="64" height="64" fill="#0B0D12"/>
-  <!-- Subtle precision radar sweep wedge -->
-  <path d="M32 32L45.4 18.6A19 19 0 0 1 51 32H32Z" fill="url(#r303-sweep)"/>
-  <!-- Delicate concentric arcs -->
-  <circle cx="32" cy="32" r="19" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.5"/>
-  <circle cx="32" cy="32" r="12" stroke="#2DD4BF" stroke-opacity="0.34" stroke-width="1.5"/>
-  <!-- Precision 4-axis micro ticks -->
-  <path d="M32 10.5V14.5M32 49.5V53.5M10.5 32H14.5M49.5 32H53.5" stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="1.5" stroke-linecap="round"/>
-  <!-- Crisp radar beam -->
-  <path d="M32 32L45.2 18.8" stroke="url(#r303-beam)" stroke-width="2.4" stroke-linecap="round"/>
-  <!-- Target ping & center beacon -->
-  <circle cx="42.5" cy="24.5" r="2.2" fill="#34D399"/>
-  <circle cx="42.5" cy="24.5" r="4.2" fill="#34D399" fill-opacity="0.22"/>
-  <circle cx="32" cy="32" r="2.8" fill="#FFFFFF"/>
+  <rect width="64" height="64" fill="#0B0E11"/>
+  <!-- Tactical radar sweep wedge -->
+  <path d="M32 32L46.8 17.2A21 21 0 0 1 53 32H32Z" fill="#10B981" fill-opacity="0.24"/>
+  <!-- Precision segmented targeting outer ring -->
+  <path d="M14.3 20.5A21 21 0 0 1 28 11.4" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M36 11.4A21 21 0 0 1 52.6 28" stroke="#10B981" stroke-opacity="0.72" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M52.6 36A21 21 0 0 1 36 52.6" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M28 52.6A21 21 0 0 1 11.4 36" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="M11.4 28A21 21 0 0 1 14.3 20.5" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Inner telemetry reticle ring -->
+  <circle cx="32" cy="32" r="12.5" stroke="#34D399" stroke-opacity="0.45" stroke-width="2"/>
+  <!-- Cardinal calibration ticks -->
+  <path d="M32 8.5V13.5M32 50.5V55.5M8.5 32H13.5M50.5 32H55.5" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round"/>
+  <!-- Primary scanner vector arm -->
+  <path d="M32 32L46.4 17.6" stroke="#34D399" stroke-width="3.2" stroke-linecap="round"/>
+  <!-- Locked target ping diamond -->
+  <path d="M44 21.2L47.8 25L44 28.8L40.2 25L44 21.2Z" fill="#10B981"/>
+  <circle cx="44" cy="25" r="1.4" fill="#FFFFFF"/>
+  <!-- Center radar origin -->
+  <circle cx="32" cy="32" r="4.2" fill="#10B981"/>
+  <circle cx="32" cy="32" r="2.2" fill="#FFFFFF"/>
 </svg>
