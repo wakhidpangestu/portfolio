@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import { motion } from "motion/react";
 import { useEffect, useState } from "react";
 
@@ -98,16 +97,6 @@ export function TopNavbar() {
             </a>
           );
         })}
-        <span
-          aria-hidden="true"
-          className="mx-0.5 h-4 w-px bg-black/[0.08]"
-        />
-        <Link
-          href="/cv"
-          className="relative cursor-pointer whitespace-nowrap rounded-full px-2 py-1.5 font-medium text-[#6e6e73] transition-colors hover:text-[#1d1d1f] min-[360px]:px-2.5 sm:px-3"
-        >
-          CV
-        </Link>
       </nav>
     </header>
   );
