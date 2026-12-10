@@ -1,23 +1,11 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" fill="#0B0E11"/>
-  <!-- Tactical radar sweep wedge -->
-  <path d="M32 32L46.8 17.2A21 21 0 0 1 53 32H32Z" fill="#10B981" fill-opacity="0.24"/>
-  <!-- Precision segmented targeting outer ring -->
-  <path d="M14.3 20.5A21 21 0 0 1 28 11.4" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="2.6" stroke-linecap="round"/>
-  <path d="M36 11.4A21 21 0 0 1 52.6 28" stroke="#10B981" stroke-opacity="0.72" stroke-width="2.6" stroke-linecap="round"/>
-  <path d="M52.6 36A21 21 0 0 1 36 52.6" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="2.6" stroke-linecap="round"/>
-  <path d="M28 52.6A21 21 0 0 1 11.4 36" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="2.6" stroke-linecap="round"/>
-  <path d="M11.4 28A21 21 0 0 1 14.3 20.5" stroke="#FFFFFF" stroke-opacity="0.28" stroke-width="2.6" stroke-linecap="round"/>
-  <!-- Inner telemetry reticle ring -->
-  <circle cx="32" cy="32" r="12.5" stroke="#34D399" stroke-opacity="0.45" stroke-width="2"/>
-  <!-- Cardinal calibration ticks -->
-  <path d="M32 8.5V13.5M32 50.5V55.5M8.5 32H13.5M50.5 32H55.5" stroke="#FFFFFF" stroke-opacity="0.45" stroke-width="2.2" stroke-linecap="round"/>
-  <!-- Primary scanner vector arm -->
-  <path d="M32 32L46.4 17.6" stroke="#34D399" stroke-width="3.2" stroke-linecap="round"/>
-  <!-- Locked target ping diamond -->
-  <path d="M44 21.2L47.8 25L44 28.8L40.2 25L44 21.2Z" fill="#10B981"/>
-  <circle cx="44" cy="25" r="1.4" fill="#FFFFFF"/>
-  <!-- Center radar origin -->
-  <circle cx="32" cy="32" r="4.2" fill="#10B981"/>
-  <circle cx="32" cy="32" r="2.2" fill="#FFFFFF"/>
+  <rect width="64" height="64" fill="#090B0E"/>
+  <!-- 3 bold structural aperture segments -->
+  <path d="M51.8 34.8A20 20 0 0 1 34.8 51.8L34 46.1A14.2 14.2 0 0 0 46.1 34Z" fill="#FFFFFF"/>
+  <path d="M29.2 51.8A20 20 0 0 1 12.2 34.8L17.9 34A14.2 14.2 0 0 0 30 46.1Z" fill="#FFFFFF"/>
+  <path d="M12.2 29.2A20 20 0 0 1 29.2 12.2L30 17.9A14.2 14.2 0 0 0 17.9 30Z" fill="#FFFFFF"/>
+  <!-- Active swept radar sector (top-right quadrant) -->
+  <path d="M34.9 11.7A20.5 20.5 0 0 1 52.3 29.1L40.7 30.8A8.8 8.8 0 0 0 33.2 23.3Z" fill="#10B981"/>
+  <!-- Precision tactical core -->
+  <path d="M32 26.5L37.5 32L32 37.5L26.5 32Z" fill="#FFFFFF"/>
 </svg>
