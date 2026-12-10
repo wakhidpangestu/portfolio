@@ -1,40 +1,39 @@
 import { PROFILE } from "@/data/profile";
 
-export interface CvContactLink {
-  label: string;
-  display: string;
-  href: string;
+export interface CvTextPart {
+  text: string;
+  bold?: boolean;
+  href?: string;
 }
 
 export interface CvExperience {
   company: string;
-  companyUrl?: string;
-  role: string;
+  roleLocation: string;
   period: string;
-  location: string;
-  bullets: string[];
-  stack: string;
+  bullets: CvTextPart[][];
+  tech?: string;
 }
 
 export interface CvProject {
-  name: string;
-  badge: string;
-  links: { label: string; display: string; href: string }[];
-  bullets: string[];
-  stack: string;
+  title: string;
+  urlDisplay: string;
+  urlHref: string;
+  bullets: CvTextPart[][];
+  tech: string;
 }
 
 export interface CvEducation {
   school: string;
-  degree: string;
   period: string;
+  degreePrefix: string;
   metric: string;
   coursework: string;
 }
 
-export interface CvCertificationGroup {
-  issuer: string;
-  items: { title: string; detail: string; verifyUrl?: string }[];
+export interface CvAwardOrCert {
+  lead: string;
+  detail: string;
+  links?: { label: string; href: string }[];
 }
 
 export interface CvSkillRow {
@@ -44,298 +43,343 @@ export interface CvSkillRow {
 
 export const CV_DATA = {
   name: PROFILE.name,
-  handle: "zenspectra",
   headline: "Full-Stack, AI Systems & Web3 Engineer",
-  affiliation: "S1 Teknik Informatika, Universitas Indraprasta PGRI (UNINDRA)",
   location: PROFILE.location,
+  phone: PROFILE.contact.phone,
+  email: PROFILE.contact.email,
   pdfUrl: PROFILE.cvUrl,
-  contacts: [
+  links: [
     {
-      label: "Email",
-      display: PROFILE.contact.email,
-      href: `mailto:${PROFILE.contact.email}`,
-    },
-    {
-      label: "Phone",
-      display: PROFILE.contact.phone,
-      href: "tel:+6285190615356",
-    },
-    {
-      label: "GitHub",
-      display: "github.com/wakhidpangestu",
-      href: PROFILE.contact.github,
-    },
-    {
-      label: "LinkedIn",
-      display: "linkedin.com/in/wakhidpangestu",
-      href: PROFILE.contact.linkedin,
-    },
-    {
-      label: "Portfolio",
       display: "wakhidpangestu.web.id",
       href: PROFILE.url,
     },
     {
-      label: "ZenLab Studio",
+      display: "github.com/wakhidpangestu",
+      href: PROFILE.contact.github,
+    },
+    {
+      display: "linkedin.com/in/wakhidpangestu",
+      href: PROFILE.contact.linkedin,
+    },
+    {
       display: "zenlabstudio.biz.id",
       href: PROFILE.contact.studio,
     },
-  ] as CvContactLink[],
-  summary:
-    "Full-Stack, AI Systems & Web3 Engineer shipping production SaaS, decentralized subnets, and OSINT security tooling, notably achieving multiple national and global hackathon placements solo across a focused 2-month sprint. Informatics Engineering undergraduate at Universitas Indraprasta PGRI (GPA 3.72/4.00) with 2+ years of engineering experience as Founder & CTO at ZenLab Studio and Technical Mentor (AI Engineer Path) at Dicoding Community Network UNINDRA.",
-  highlights: [
-    { metric: "2+ Years", label: "Production Engineering" },
-    { metric: "6 Placements", label: "National & Global Hackathons" },
-    { metric: "#7 Solo Top 10", label: "IMPHNEN 303 (Score 414.7)" },
-    { metric: "GPA 3.72/4.00", label: "S1 Informatics (UNINDRA)" },
   ],
+  summary:
+    "Full-Stack, AI Systems & Web3 Engineer, Founder & CTO at ZenLab Studio, and Informatics Engineering student (GPA 3.72/4.00) with 2+ years of hands-on experience shipping production web apps, AI agents, and Web3 infrastructure. Achieved 6+ national and global hackathon placements across a focused 2-month sprint (Vantage NetUID 682 Track 1, R303 Top Final #7 Only Solo in Top 10 at IMPHNEN 303, Guyub GDGoC ITB STACK Top 20 Best Project, Zaky UINIC 8.0 #9, ZAP LOGICODIX 2026 #10, and Pandu ETHJKT #12), while mentoring learners on the AI Engineer Path at Dicoding Community Network UNINDRA.",
   experiences: [
     {
       company: "ZenLab Studio",
-      companyUrl: "https://zenlabstudio.biz.id",
-      role: "Founder, CTO & Full-Stack Engineer",
-      period: "Aug 2023 - Present",
-      location: "Jakarta, Indonesia",
+      roleLocation: "Founder, CTO & Software Engineer - Jakarta, Indonesia",
+      period: "(August 2023 - Present)",
       bullets: [
-        "Founded a SaaS startup and software engineering studio (zenlabstudio.biz.id) delivering production web platforms, custom software, and digital products for SMEs through enterprise clients.",
-        "Architected full-stack web apps, an internal Admin OS, Ask AI Gemini workflows, and automated proposal and demo pipelines using Next.js, TypeScript, Supabase Postgres 17 with RLS, Supabase Realtime, and Vercel.",
-        "Launched a minimalist branded bio-link hub (link.zenlabstudio.biz.id) and expanded studio operations into on-demand gadget diagnostics and repair via Teknify.id.",
-        "Led product architecture, UI/UX engineering, REST API integration, deployment, and end-to-end client delivery.",
+        [
+          { text: "Founded a SaaS startup and software engineering studio (" },
+          { text: "zenlabstudio.biz.id", href: "https://zenlabstudio.biz.id" },
+          {
+            text: ") delivering custom websites, business platforms, and digital products for SMEs through enterprise clients.",
+          },
+        ],
+        [
+          { text: "Architected and shipped full-stack web applications, an internal " },
+          { text: "Admin OS", bold: true },
+          { text: ", an " },
+          { text: "Ask AI Gemini assistant", bold: true },
+          {
+            text: ", and real-time lead pipelines using Next.js, TypeScript, Supabase Postgres 17 with RLS, Supabase Realtime, and Vercel.",
+          },
+        ],
+        [
+          { text: "Built a custom branded bio-link and catalog hub (" },
+          {
+            text: "link.zenlabstudio.biz.id",
+            href: "https://link.zenlabstudio.biz.id",
+          },
+          {
+            text: ") and expanded studio services into on-demand gadget diagnostics and repair via ",
+          },
+          { text: "Teknify.id", bold: true },
+          { text: "." },
+        ],
+        [
+          {
+            text: "Led product architecture, UI/UX engineering, REST API integration, deployment, and client delivery end-to-end.",
+          },
+        ],
       ],
-      stack:
-        "Next.js, TypeScript, React, Supabase (Postgres 17 + RLS, Realtime), Gemini AI, Node.js, Tailwind CSS, Vercel",
+      tech: "TypeScript, Next.js, React, Tailwind CSS, Node.js, Supabase (Postgres 17 + RLS, Realtime), Gemini API, Vercel.",
     },
     {
       company: "Dicoding Community Network UNINDRA",
-      role: "Technical Mentor (AI Engineer Path)",
-      period: "Nov 2025 - May 2026",
-      location: "Jakarta, Indonesia",
+      roleLocation: "Technical Mentor (AI Engineer Path) - Jakarta, Indonesia",
+      period: "(November 2025 - May 2026)",
       bullets: [
-        "Mentored university learners across the AI Engineer path covering Python, AI/ML fundamentals, LLMs, RAG, AI Agents, LangChain, and practical API integration workflows.",
-        "Served as technical speaker for Breaking Into Data & AI (Jan 2026), presenting applied AI engineering pipelines and modern developer tooling.",
+        [
+          { text: "Mentored community participants across the " },
+          { text: "AI Engineer learning path", bold: true },
+          {
+            text: ", covering Python, AI/ML fundamentals, LLMs, RAG, AI Agents, LangChain, and practical API integration workflows.",
+          },
+        ],
+        [
+          { text: "Served as technical speaker for " },
+          { text: "Breaking Into Data & AI", bold: true },
+          {
+            text: " (January 2026), sharing applied AI engineering practices, emerging tooling, and career pathways.",
+          },
+        ],
+        [
+          {
+            text: "Collaborated with fellow mentors and organizers to shape technical sessions, hands-on project guidance, and community learning programs.",
+          },
+        ],
       ],
-      stack: "Python, LLMs, RAG, AI Agents, LangChain, REST APIs",
+      tech: "Python, LLMs, RAG, AI Agents, LangChain, REST APIs.",
     },
     {
       company: "CV. Fenta Mitra Teknologi",
-      role: "IT Support Technician",
-      period: "Jan 2023 - May 2023",
-      location: "Depok, Indonesia",
+      roleLocation: "IT Support Technician - Pancoran Mas, Depok (On-site)",
+      period: "(January 2023 - May 2023)",
       bullets: [
-        "Installed and configured Windows operating systems across 30+ workstations and executed preventive hardware and system health maintenance.",
-        "Diagnosed hardware, local network, peripheral, and Active Directory user account issues to maintain daily workstation uptime.",
+        [
+          {
+            text: "Installed and configured Windows operating systems across ",
+          },
+          { text: "30+ organizational workstations", bold: true },
+          {
+            text: " and executed scheduled preventive maintenance and system health checks.",
+          },
+        ],
+        [
+          {
+            text: "Diagnosed and resolved hardware, software, local network, printer, and peripheral connectivity issues to maintain workstation uptime.",
+          },
+        ],
+        [
+          {
+            text: "Assisted with Active Directory user account administration, OS deployments, software updates, and technical support documentation.",
+          },
+        ],
       ],
-      stack: "Windows Administration, Active Directory, Linux, MikroTik, Git",
     },
   ] as CvExperience[],
   projects: [
     {
-      name: "Vantage",
-      badge: "2026 Bittensor Global Hackathon | Track 1 (NetUID 682)",
-      links: [
-        {
-          label: "Live",
-          display: "vantage-subnet.vercel.app",
-          href: "https://vantage-subnet.vercel.app",
-        },
-        {
-          label: "GitHub",
-          display: "github.com/wakhidpangestu/vantage-subnet",
-          href: "https://github.com/wakhidpangestu/vantage-subnet",
-        },
-      ],
+      title: "Vantage - Geo-Vantage Anti-Cloaking Threat Subnet on Bittensor",
+      urlDisplay: "vantage-subnet.vercel.app",
+      urlHref: "https://vantage-subnet.vercel.app",
       bullets: [
-        "Engineered a decentralized geo-vantage anti-cloaking and wallet-drainer threat intelligence subnet on Bittensor (NetUID 682) with Hard Gate scoring and /24 Sybil resistance.",
-        "Built a Hybrid Rust-First Runtime (tokio, axum, ML-DSA-65 PQC) paired with a Python Bittensor v11 CRv3/Yuma3 bridge, hardened Playwright browser sandbox, Foundry EVM registry (VantageThreatRegistry.sol), and Chrome MV3 pre-click wallet guard.",
+        [
+          {
+            text: "Engineered a geo-vantage anti-cloaking and wallet-drainer threat subnet for ",
+          },
+          {
+            text: "2026 Bittensor Global Hackathon Track 1 (NetUID 682)",
+            bold: true,
+          },
+          {
+            text: " with Hard Gate incentives and /24 Sybil resistance (",
+          },
+          {
+            text: "github.com/wakhidpangestu/vantage-subnet",
+            href: "https://github.com/wakhidpangestu/vantage-subnet",
+          },
+          { text: ")." },
+        ],
+        [
+          {
+            text: "Built a Hybrid Rust-First Runtime (tokio, axum, ML-DSA-65 PQC), Python Bittensor v11 CRv3/Yuma3 bridge, hardened Playwright browser sandbox, Foundry EVM (VantageThreatRegistry.sol), Chrome MV3 wallet guard, and Next.js dashboard.",
+          },
+        ],
       ],
-      stack:
-        "Rust (tokio, axum, ML-DSA-65), Python, Bittensor v11, Playwright, Foundry / Solidity, Chrome MV3, Next.js",
+      tech: "Rust (tokio, axum, ML-DSA-65 PQC), Python, Bittensor v11, Playwright, Foundry / Solidity, Chrome MV3, Next.js.",
     },
     {
-      name: "R303 / JUDOLRADAR OS",
-      badge: "IMPHNEN Hackathon 303 | Top Final #7 (Fase 2, Score 414.7) | Only Solo Entry in Top 10",
-      links: [
-        {
-          label: "GitHub",
-          display: "github.com/wakhidpangestu/R303",
-          href: "https://github.com/wakhidpangestu/R303",
-        },
-      ],
+      title: "R303 (JUDOLRADAR OS) - Cyber OSINT & Anti-Gambling Radar",
+      urlDisplay: "github.com/wakhidpangestu/R303",
+      urlHref: "https://github.com/wakhidpangestu/R303",
       bullets: [
-        "Ranked Top Final #7 in Fase 2 (Score 414.7) as the only solo entry in the Top 10 out of 40 advancing teams (final winner announcement pending).",
-        "Developed a passive cyber OSINT and anti-illegal-gambling intelligence workbench indexing 1.88M+ TrustPositif domains in SQLite WAL with 12 OSINT tools, a WebGL 3D Syndicate Network Graph, and 3-pass deterministic verification.",
+        [
+          {
+            text: "IMPHNEN Hackathon 303 - Top Final #7 (Fase 2, Score 414.7, Only Solo Entry in Top 10 out of 40 teams; final winner announcement pending)",
+            bold: true,
+          },
+          { text: "." },
+        ],
+        [
+          { text: "Developed a passive OSINT workbench indexing " },
+          { text: "1.88M+ TrustPositif domains", bold: true },
+          {
+            text: " in SQLite WAL with 12 OSINT tools, a WebGL 3D Syndicate Network Graph, and 3-pass deterministic verification.",
+          },
+        ],
       ],
-      stack: "Python, SQLite WAL, WebGL, OSINT Tooling, Scrapling",
+      tech: "Python, SQLite WAL, WebGL, OSINT CLI Tooling, Scrapling.",
     },
     {
-      name: "Guyub",
-      badge: "GDGoC ITB STACK 2026 | Top 20 Best Project & Top Semifinalist",
-      links: [
-        {
-          label: "Live",
-          display: "guyubapp.web.id",
-          href: "https://guyubapp.web.id",
-        },
-        {
-          label: "GitHub",
-          display: "github.com/wakhidpangestu/guyub",
-          href: "https://github.com/wakhidpangestu/guyub",
-        },
-      ],
+      title: "Guyub - Community & Campus Event Operations Platform",
+      urlDisplay: "guyubapp.web.id",
+      urlHref: "https://guyubapp.web.id",
       bullets: [
-        "Built an all-in-one community and campus event operations platform unifying admin, organizer, committee, and attendee workflows with Merkle tree certificate verification across web and mobile.",
+        [
+          {
+            text: "Engineered an all-in-one community and campus event operations platform unifying admin, organizer, committee, and attendee workflows with Merkle verification (",
+          },
+          {
+            text: "GDGoC ITB STACK 2026 - Top 20 Best Project & Top Semifinalist",
+            bold: true,
+          },
+          { text: ")." },
+        ],
       ],
-      stack: "Flutter, Dart, Firebase, Cloud Functions, Firestore, Merkle Proofs",
+      tech: "Flutter, Dart, Firebase, Cloud Functions, Firestore, Merkle Proofs.",
     },
     {
-      name: "ZAP (Zero Answer Policy)",
-      badge: "LOGICODIX 2026 | #10 Top Semifinalist",
-      links: [
-        {
-          label: "Live",
-          display: "chatzap.web.id",
-          href: "https://chatzap.web.id",
-        },
-        {
-          label: "GitHub",
-          display: "github.com/wakhidpangestu/ZAP",
-          href: "https://github.com/wakhidpangestu/ZAP",
-        },
-      ],
+      title: "ZAP (Zero Answer Policy) - Socratic AI Math Tutor & 3D Whiteboard",
+      urlDisplay: "chatzap.web.id",
+      urlHref: "https://chatzap.web.id",
       bullets: [
-        "Created a Socratic cognitive AI math tutor and real-time Three.js/WebGL 3D interactive whiteboard backed by SymPy deterministic verification to guide students step by step without revealing answers.",
+        [
+          {
+            text: "Built a Socratic cognitive AI math tutor with a Three.js/WebGL interactive 3D whiteboard and SymPy deterministic verification guiding students step-by-step (",
+          },
+          { text: "LOGICODIX 2026 - #10 Top Semifinalist", bold: true },
+          { text: ")." },
+        ],
       ],
-      stack: "Next.js, TypeScript, Three.js / WebGL, Python, SymPy",
+      tech: "Next.js, TypeScript, Three.js / WebGL, Python, SymPy.",
     },
     {
-      name: "Zaky",
-      badge: "UINIC 8.0 | #9 Top Semifinalist",
-      links: [
-        {
-          label: "Live",
-          display: "zakyapp.vercel.app",
-          href: "https://zakyapp.vercel.app",
-        },
-        {
-          label: "GitHub",
-          display: "github.com/wakhidpangestu/zaky",
-          href: "https://github.com/wakhidpangestu/zaky",
-        },
-      ],
+      title: "Zaky - Federated Zakat Distribution Verification Network",
+      urlDisplay: "zakyapp.vercel.app",
+      urlHref: "https://zakyapp.vercel.app",
       bullets: [
-        "Architected a federated zakat verification network implementing 4-eyes segregation, append-only hash-chain audit trails, Ed25519 cross-institutional cryptographic attestation, and a 3D office simulation.",
+        [
+          {
+            text: "Architected a federated verification network with 4-eyes segregation, append-only hash-chain audit trails, Ed25519 cross-institutional attestation, and a 3D office simulation (",
+          },
+          { text: "UINIC 8.0 - #9 Top Semifinalist", bold: true },
+          { text: ")." },
+        ],
       ],
-      stack: "Next.js, TypeScript, PostgreSQL, Three.js, Ed25519, Tailwind CSS",
+      tech: "Next.js, TypeScript, PostgreSQL, Three.js, Ed25519, Tailwind CSS.",
     },
     {
-      name: "Pandu",
-      badge: "ETHJKT Hackathon 2026 | #12 Placement",
-      links: [
-        {
-          label: "Live",
-          display: "panduweb3.my.id",
-          href: "https://www.panduweb3.my.id",
-        },
-        {
-          label: "GitHub",
-          display: "github.com/PANDUWEB3/pandu",
-          href: "https://github.com/PANDUWEB3/pandu",
-        },
-      ],
+      title: "Pandu - Web3 Real-World Asset (RWA) Platform",
+      urlDisplay: "panduweb3.my.id",
+      urlHref: "https://www.panduweb3.my.id",
       bullets: [
-        "Built a Web3 real-world asset (RWA) prototype during the Ethereum Jakarta hackathon exploring composable onchain rails for real-world asset accessibility.",
+        [
+          {
+            text: "Built a Web3 RWA prototype exploring composable onchain rails for real-world asset accessibility during the Ethereum Jakarta sprint (",
+          },
+          { text: "ETHJKT Hackathon 2026 - #12 Placement", bold: true },
+          { text: ")." },
+        ],
       ],
-      stack: "TypeScript, Solidity, Viem, Ethereum",
+      tech: "TypeScript, Solidity, Viem, Ethereum.",
     },
   ] as CvProject[],
   education: [
     {
       school: "Universitas Indraprasta PGRI (UNINDRA)",
-      degree: "S1 Teknik Informatika (Bachelor of Technology, Informatics Engineering)",
-      period: "Jul 2024 - Sep 2028",
+      period: "(July 2024 - September 2028)",
+      degreePrefix: "Bachelor of Technology, Informatics Engineering - ",
       metric: "GPA 3.72 / 4.00",
       coursework:
-        "Java Programming, Object-Oriented Programming, Database Design & SQL, Backend Development, Data Structures & Algorithms",
+        "Coursework: Java Programming, Database Design, SQL, Backend Development, Object-Oriented Programming (OOP), Data Structures & Algorithms.",
     },
     {
       school: "SMK Negeri 3 Depok",
-      degree: "High School Diploma, Computer and Network Engineering",
-      period: "Jun 2021 - Mar 2024",
+      period: "(June 2021 - March 2024)",
+      degreePrefix: "High School Diploma, Computer and Network Engineering - ",
       metric: "Grade 87 / 100",
       coursework:
-        "MikroTik RouterOS, Cisco Packet Tracer, Linux & Windows Administration, HTML/CSS/JavaScript, SQL, Git",
+        "Coursework: Network Configuration, MikroTik RouterOS, Cisco Packet Tracer, Linux & Windows Administration, HTML/CSS/JS, Java, SQL, Git.",
     },
   ] as CvEducation[],
-  certificationGroups: [
+  competitionsAndCertifications: [
     {
-      issuer: "Dicoding",
-      items: [
+      lead: "Track 1 Participant (NetUID 682)",
+      detail: "2026 Bittensor Global Hackathon (Build a Subnet) | Project: Vantage",
+    },
+    {
+      lead: "Top Final #7 (Score 414.7, Only Solo in Top 10; Final Pending)",
+      detail: "IMPHNEN Hackathon 303 | Project: R303 (JUDOLRADAR OS)",
+    },
+    {
+      lead: "Top 20 Best Project & Top Semifinalist",
+      detail: "GDGoC ITB STACK 2026 (Bandung) | Project: Guyub",
+    },
+    {
+      lead: "#9 Top Semifinalist",
+      detail: "UINIC 8.0 Web Development Competition (Yogyakarta) | Project: Zaky",
+    },
+    {
+      lead: "#10 Top Semifinalist",
+      detail: "LOGICODIX 2026 (Surabaya) | Project: ZAP (Zero Answer Policy)",
+    },
+    {
+      lead: "#12 Placement",
+      detail: "ETHJKT Hackathon 2026 (Ethereum Jakarta) | Project: Pandu",
+    },
+    {
+      lead: "Speaker, Breaking Into Data & AI",
+      detail:
+        "Certificate of Appreciation, Dicoding Community Network UNINDRA (Jan 2026)",
+    },
+    {
+      lead: "Belajar Dasar AI",
+      detail: "Dicoding Indonesia (Dec 2025 - Dec 2028)",
+      links: [
         {
-          title: "Belajar Dasar AI",
-          detail: "Dicoding Indonesia, Dec 2025 - Dec 2028",
-          verifyUrl: "https://www.dicoding.com/certificates/ERZR233GQPYV",
-        },
-        {
-          title: "Speaker: Breaking Into Data & AI",
-          detail: "Dicoding Community Network UNINDRA, Jan 2026",
+          label: "[Verify]",
+          href: "https://www.dicoding.com/certificates/ERZR233GQPYV",
         },
       ],
     },
     {
-      issuer: "Microsoft",
-      items: [
+      lead: "Microsoft Certified: Security, Compliance, and Identity Fundamentals",
+      detail: "Microsoft (Jun 2024)",
+    },
+    {
+      lead: "Microsoft Certified: Azure AI Fundamentals",
+      detail: "CloudSewa (Jan 2024)",
+    },
+    {
+      lead: "JavaScript (Intermediate & Basic)",
+      detail: "HackerRank (Jul 2024)",
+      links: [
         {
-          title: "Security, Compliance & Identity Fundamentals",
-          detail: "Microsoft, Jun 2024",
+          label: "[Intermediate]",
+          href: "https://www.hackerrank.com/certificates/75328e78dde4",
         },
         {
-          title: "Azure AI Fundamentals",
-          detail: "CloudSewa, Jan 2024",
+          label: "[Basic]",
+          href: "https://www.hackerrank.com/certificates/cf104734bb0d",
         },
       ],
     },
     {
-      issuer: "HackerRank",
-      items: [
+      lead: "Front End Dev Libraries (Jul 2023) & Responsive Web Design (Jun 2023)",
+      detail: "freeCodeCamp",
+      links: [
         {
-          title: "JavaScript (Intermediate)",
-          detail: "Jul 2024",
-          verifyUrl: "https://www.hackerrank.com/certificates/75328e78dde4",
+          label: "[Front End]",
+          href: "https://www.freecodecamp.org/certification/h1ddd/front-end-development-libraries",
         },
         {
-          title: "JavaScript (Basic)",
-          detail: "Jul 2024",
-          verifyUrl: "https://www.hackerrank.com/certificates/cf104734bb0d",
-        },
-      ],
-    },
-    {
-      issuer: "freeCodeCamp",
-      items: [
-        {
-          title: "Front End Development Libraries",
-          detail: "Jul 2023",
-          verifyUrl:
-            "https://www.freecodecamp.org/certification/h1ddd/front-end-development-libraries",
-        },
-        {
-          title: "Responsive Web Design",
-          detail: "Jun 2023",
-          verifyUrl:
-            "https://www.freecodecamp.org/certification/h1ddd/responsive-web-design",
+          label: "[RWD]",
+          href: "https://www.freecodecamp.org/certification/h1ddd/responsive-web-design",
         },
       ],
     },
     {
-      issuer: "HackQuest",
-      items: [
-        {
-          title: "Ethereum Builder & Arbitrum Builder",
-          detail: "Web3 Credentials",
-        },
-      ],
+      lead: "Ethereum Builder & Arbitrum Builder",
+      detail: "HackQuest",
     },
-  ] as CvCertificationGroup[],
+  ] as CvAwardOrCert[],
   skills: [
     {
       category: "Languages",
@@ -345,25 +389,26 @@ export const CV_DATA = {
     {
       category: "Frontend & Mobile",
       items:
-        "Next.js, React, Tailwind CSS, Flutter, Three.js / WebGL, Electron, Kotlin",
+        "Next.js, React, Tailwind CSS, Flutter, Three.js / WebGL, Electron, Kotlin, SCSS/SASS, HTML5",
     },
     {
       category: "Backend & Databases",
       items:
-        "Node.js, PostgreSQL, Supabase (Postgres 17 + RLS, Realtime), SQLite WAL, Firebase, REST APIs",
+        "Node.js, PostgreSQL, Supabase (Postgres 17 + RLS, Realtime), SQLite WAL, Firebase, REST APIs, Database Design",
     },
     {
       category: "AI & Agents",
-      items: "LLMs, RAG, AI Agents, LangChain, Gemini AI, SymPy",
+      items: "LLMs, RAG, AI Agents, LangChain, Gemini API, SymPy, AI/ML Fundamentals",
     },
     {
       category: "Web3 & Security",
       items:
-        "Bittensor (v11 CRv3/Yuma3), Ethereum / EVM, Foundry, Viem, ML-DSA-65 PQC, Ed25519, OSINT",
+        "Bittensor (v11 CRv3/Yuma3), Ethereum / EVM, Foundry, Viem, Smart Contracts, ML-DSA-65 PQC, Ed25519, OSINT",
     },
     {
-      category: "DevOps & Infra",
-      items: "Git, Vercel, AWS, Playwright, Linux, MikroTik RouterOS",
+      category: "DevOps & Cloud",
+      items:
+        "Git, Vercel, AWS, Playwright, Linux & Windows Administration, MikroTik RouterOS",
     },
   ] as CvSkillRow[],
 } as const;

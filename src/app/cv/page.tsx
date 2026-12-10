@@ -5,13 +5,13 @@ import { PROFILE } from "@/data/profile";
 
 export const metadata: Metadata = {
   title: "CV",
-  description: `${CV_DATA.name} (${CV_DATA.handle}) - ${CV_DATA.headline}. ${CV_DATA.affiliation}.`,
+  description: `${CV_DATA.name} - ${CV_DATA.headline}. S1 Informatics Engineering, Universitas Indraprasta PGRI (UNINDRA).`,
   alternates: {
     canonical: `${PROFILE.url}/cv`,
   },
   openGraph: {
     title: `CV | ${CV_DATA.name}`,
-    description: `${CV_DATA.headline} - ${CV_DATA.affiliation}.`,
+    description: `${CV_DATA.headline} - ${CV_DATA.location}.`,
     url: `${PROFILE.url}/cv`,
     type: "profile",
   },

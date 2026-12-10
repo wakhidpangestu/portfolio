@@ -103,14 +103,14 @@
 
 @page {
   size: A4;
-  margin: 11mm 13mm;
+  margin: 13mm 16mm;
 }
 
 @media print {
   html,
   body {
     background-color: #ffffff !important;
-    color: #111315 !important;
+    color: #000000 !important;
     scroll-behavior: auto !important;
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact;
