@@ -1,11 +1,5 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <defs>
-    <linearGradient id="zap-amber" x1="14" y1="30" x2="50" y2="50" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFB020"/>
-      <stop offset="100%" stop-color="#FF7A00"/>
-    </linearGradient>
-  </defs>
   <rect width="64" height="64" fill="#09090B"/>
-  <path d="M14 14H50V20L36 34L30 28L35.5 22.5H14V14Z" fill="#FFFFFF"/>
-  <path d="M50 50H14V44L28 30L34 36L28.5 41.5H50V50Z" fill="url(#zap-amber)"/>
+  <path d="M19.5 20.5H42.5L19.5 43.5H34" stroke="#FFFFFF" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="42.8" cy="43.5" r="3.3" fill="#FF8A00"/>
 </svg>

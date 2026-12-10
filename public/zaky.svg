@@ -1,31 +1,6 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <defs>
-    <clipPath id="zaky-clip-a">
-      <circle cx="37.0" cy="19.9" r="4.8"/>
-      <circle cx="44.1" cy="37.0" r="4.8"/>
-      <circle cx="27.0" cy="44.1" r="4.8"/>
-      <circle cx="19.9" cy="27.0" r="4.8"/>
-    </clipPath>
-    <clipPath id="zaky-clip-b">
-      <circle cx="27.0" cy="19.9" r="4.8"/>
-      <circle cx="44.1" cy="27.0" r="4.8"/>
-      <circle cx="37.0" cy="44.1" r="4.8"/>
-      <circle cx="19.9" cy="37.0" r="4.8"/>
-    </clipPath>
-    <mask id="zaky-weave-a">
-      <rect width="64" height="64" fill="#FFFFFF"/>
-      <g clip-path="url(#zaky-clip-a)">
-        <rect x="19.9" y="19.9" width="24.2" height="24.2" stroke="#000000" stroke-width="9.0" transform="rotate(45 32 32)"/>
-      </g>
-    </mask>
-    <mask id="zaky-weave-b">
-      <rect width="64" height="64" fill="#FFFFFF"/>
-      <g clip-path="url(#zaky-clip-b)">
-        <rect x="19.9" y="19.9" width="24.2" height="24.2" stroke="#000000" stroke-width="9.0"/>
-      </g>
-    </mask>
-  </defs>
-  <rect width="64" height="64" fill="#064E3B"/>
-  <rect x="19.9" y="19.9" width="24.2" height="24.2" stroke="#FFFFFF" stroke-width="5.4" mask="url(#zaky-weave-a)"/>
-  <rect x="19.9" y="19.9" width="24.2" height="24.2" stroke="#34D399" stroke-width="5.4" transform="rotate(45 32 32)" mask="url(#zaky-weave-b)"/>
+  <rect width="64" height="64" fill="#063D2E"/>
+  <rect x="20.5" y="20.5" width="23" height="23" rx="2" stroke="#FFFFFF" stroke-width="2.9"/>
+  <rect x="20.5" y="20.5" width="23" height="23" rx="2" stroke="#FFFFFF" stroke-width="2.9" transform="rotate(45 32 32)"/>
+  <path d="M32 28.4L35.6 32L32 35.6L28.4 32Z" fill="#34D399"/>
 </svg>

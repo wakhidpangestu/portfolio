@@ -571,9 +571,9 @@ export function PortfolioPage() {
                   <img
                     src={project.icon}
                     alt={project.name}
-                    width={36}
-                    height={36}
-                    className={`size-9 shrink-0 ${
+                    width={40}
+                    height={40}
+                    className={`size-10 shrink-0 ${
                       project.iconPlain
                         ? "object-contain"
                         : `rounded-xl bg-white ring-1 ring-black/[0.06] ${
