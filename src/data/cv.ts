@@ -67,7 +67,7 @@ export const CV_DATA = {
     },
   ],
   summary:
-    "Full-Stack, AI Systems & Web3 Engineer, Founder & CTO at ZenLab Studio, and Informatics Engineering student (GPA 3.72/4.00) with 2+ years of hands-on experience shipping production web apps, AI agents, and Web3 infrastructure. Achieved 6+ national and global hackathon placements across a focused 2-month sprint (Vantage NetUID 682 Track 1, R303 Top Final #7 Only Solo in Top 10 at IMPHNEN 303, Guyub GDGoC ITB STACK Top 20 Best Project, Zaky UINIC 8.0 #9, ZAP LOGICODIX 2026 #10, and Pandu ETHJKT #12), while mentoring learners on the AI Engineer Path at Dicoding Community Network UNINDRA.",
+    "Full-Stack, AI Systems & Web3 Engineer, Founder & CTO at ZenLab Studio, and Informatics Engineering student (GPA 3.72/4.00) with 2+ years of experience operating in a Forward-Deployed Engineering (FDE) style: taking ambiguous, real-world problems from 0-to-1 into shipped production systems across AI, Web3, full-stack, and security tooling. Achieved 6+ national and global hackathon placements in a focused 2-month sprint (Vantage NetUID 682, R303 #7 Solo in Top 10, Guyub Top 20, Zaky #9, ZAP #10, Pandu #12) and mentored AI Engineer learners at Dicoding UNINDRA. Open to Forward Deployed Engineer (FDE), Founding Engineer, and AI Systems Engineer (MTS-track) roles.",
   experiences: [
     {
       company: "ZenLab Studio",

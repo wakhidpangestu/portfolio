@@ -87,7 +87,7 @@ export const PROFILE = {
     headlineIcon: "/zenlab.svg",
     headlineIconAlt: "ZenLab Studio",
     bioSegments: [
-      { text: "Software engineer building production web apps, AI agents, and Web3 prototypes. Currently Founder & CTO at " },
+      { text: "Forward-deployed 0-to-1 engineer building production AI systems, web apps, and Web3 infrastructure. Founder & CTO at " },
       { text: "ZenLab Studio", icon: "/zenlab.svg", iconAlt: "ZenLab Studio", href: "https://zenlabstudio.biz.id" },
       { text: " and AI Technical Mentor at " },
       { text: "Dicoding UNINDRA", icon: "/dicoding.png", iconAlt: "Dicoding Community Network UNINDRA" },
@@ -130,15 +130,23 @@ export const PROFILE = {
     heading: "Building full-stack, AI, and Web3 products",
     pillars: [
       {
-        title: "Shipping production software",
+        title: "Forward-deployed 0-to-1 engineering",
         icon: "/zenlab.svg",
         iconFit: "cover" as const,
         segments: [
-          { text: "I am a software engineer with " },
-          { text: "more than two years of hands-on experience", bold: true },
-          { text: " turning ideas into reliable digital products. As Founder & CTO of " },
+          { text: "I operate in a " },
+          { text: "Forward-Deployed Engineering (FDE) style", bold: true },
+          { text: ", taking ambiguous real-world problems from 0-to-1 into shipped production systems with " },
+          { text: "2+ years of hands-on experience", bold: true },
+          { text: ". As Founder & CTO of " },
           { text: "ZenLab Studio", icon: "/zenlab.svg", iconAlt: "ZenLab Studio", href: "https://zenlabstudio.biz.id" },
-          { text: ", I build full-stack web apps, custom Admin OS dashboards, Gemini AI workflows, and real-time systems backed by Supabase and PostgreSQL." },
+          { text: ", I architect full-stack web apps, custom Admin OS dashboards, Gemini AI workflows, and real-time Supabase/PostgreSQL systems. Open to " },
+          { text: "Forward Deployed Engineer (FDE)", bold: true },
+          { text: ", " },
+          { text: "Founding Engineer", bold: true },
+          { text: ", or " },
+          { text: "AI Systems Engineer (MTS-track)", bold: true },
+          { text: " roles." },
         ] as RichTextSegment[],
       },
       {
