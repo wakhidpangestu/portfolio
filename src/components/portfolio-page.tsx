@@ -6,6 +6,7 @@ import {
   PROFILE,
   type ProjectItem,
   type RichTextSegment,
+  type StatIconName,
 } from "@/data/profile";
 import { AnimatePresence, motion } from "motion/react";
 import { useEffect, useState } from "react";
@@ -146,6 +147,140 @@ function InstagramGlyph({ className = "size-5" }: { className?: string }) {
       <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
       <circle cx="12" cy="12" r="4" />
       <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
+function StatIcon({
+  name,
+  className = "size-5",
+}: {
+  name: StatIconName;
+  className?: string;
+}) {
+  if (name === "trophy") {
+    return (
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 24 24"
+        fill="none"
+        className={className}
+      >
+        <path
+          d="M7 4h10v5a5 5 0 0 1-10 0V4Z"
+          fill="currentColor"
+          fillOpacity="0.14"
+        />
+        <path
+          d="M7 4h10v5a5 5 0 0 1-10 0V4Z"
+          stroke="currentColor"
+          strokeWidth="1.75"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+        <path
+          d="M7 6H4.5a1.5 1.5 0 0 0-1.5 1.5v1A3.5 3.5 0 0 0 6.5 12H7m10-6h2.5A1.5 1.5 0 0 1 21 7.5v1a3.5 3.5 0 0 1-3.5 3.5H17M12 14v4m-3.5 2h7"
+          stroke="currentColor"
+          strokeWidth="1.75"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </svg>
+    );
+  }
+
+  if (name === "graduation") {
+    return (
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 24 24"
+        fill="none"
+        className={className}
+      >
+        <path
+          d="M12 4 2.5 9 12 14l9.5-5L12 4Z"
+          fill="currentColor"
+          fillOpacity="0.14"
+        />
+        <path
+          d="M12 4 2.5 9 12 14l9.5-5L12 4Zm-6 7.1V16c0 1.9 2.7 3.5 6 3.5s6-1.6 6-3.5v-4.9M21.5 9v5.5"
+          stroke="currentColor"
+          strokeWidth="1.75"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+      </svg>
+    );
+  }
+
+  if (name === "medal") {
+    return (
+      <svg
+        aria-hidden="true"
+        viewBox="0 0 24 24"
+        fill="none"
+        className={className}
+      >
+        <circle
+          cx="12"
+          cy="14.5"
+          r="5.5"
+          fill="currentColor"
+          fillOpacity="0.14"
+        />
+        <path
+          d="M8.5 3h7l-1.5 5.5h-4L8.5 3Z"
+          stroke="currentColor"
+          strokeWidth="1.75"
+          strokeLinecap="round"
+          strokeLinejoin="round"
+        />
+        <circle
+          cx="12"
+          cy="14.5"
+          r="5.5"
+          stroke="currentColor"
+          strokeWidth="1.75"
+        />
+        <path
+          d="m12 12.2.7 1.4 1.5.2-1.1 1.1.3 1.5-1.4-.7-1.4.7.3-1.5-1.1-1.1 1.5-.2.7-1.4Z"
+          fill="currentColor"
+        />
+      </svg>
+    );
+  }
+
+  return (
+    <svg
+      aria-hidden="true"
+      viewBox="0 0 24 24"
+      fill="none"
+      className={className}
+    >
+      <rect
+        x="3.5"
+        y="5.5"
+        width="17"
+        height="4"
+        rx="1.5"
+        fill="currentColor"
+        fillOpacity="0.14"
+      />
+      <rect
+        x="3.5"
+        y="5.5"
+        width="17"
+        height="15"
+        rx="2.5"
+        stroke="currentColor"
+        strokeWidth="1.75"
+      />
+      <path
+        d="M8 3.5v3m8-3v3M3.5 10h17"
+        stroke="currentColor"
+        strokeWidth="1.75"
+        strokeLinecap="round"
+      />
     </svg>
   );
 }
@@ -403,9 +538,9 @@ export function PortfolioPage() {
               >
                 <span
                   aria-hidden="true"
-                  className="mb-2 grid size-11 place-items-center rounded-full bg-white text-2xl ring-1 ring-black/[0.04]"
+                  className="mb-2 grid size-11 place-items-center rounded-full bg-white text-[#1d1d1f] shadow-[0_1px_2px_rgba(0,0,0,0.04)] ring-1 ring-black/[0.06]"
                 >
-                  {stat.emoji}
+                  <StatIcon name={stat.icon} className="size-5" />
                 </span>
                 <p className="text-2xl font-semibold tracking-tight">
                   {stat.value}
@@ -631,8 +766,30 @@ export function PortfolioPage() {
             </h2>
           </div>
 
+          <div className="mx-auto -mt-2 mb-6 flex flex-wrap items-center justify-center gap-2">
+            {PROFILE.trackRecordStats.map((stat) => (
+              <div
+                key={stat.label}
+                className="inline-flex items-center gap-2 rounded-full bg-[#f5f5f7] py-1.5 pl-1.5 pr-3.5 ring-1 ring-black/[0.04]"
+              >
+                <span
+                  aria-hidden="true"
+                  className="grid size-7 shrink-0 place-items-center rounded-full bg-white text-[#1d1d1f] shadow-[0_1px_2px_rgba(0,0,0,0.04)] ring-1 ring-black/[0.06]"
+                >
+                  <StatIcon name={stat.icon} className="size-3.5" />
+                </span>
+                <p className="text-xs leading-none text-[#6e6e73] sm:text-[13px]">
+                  <span className="font-semibold tabular-nums text-[#1d1d1f]">
+                    {stat.value}
+                  </span>{" "}
+                  {stat.label}
+                </p>
+              </div>
+            ))}
+          </div>
+
           <div
-            className="mx-auto -mt-2 mb-8 flex w-fit rounded-full bg-[#f5f5f7] p-1"
+            className="mx-auto mb-8 flex w-fit rounded-full bg-[#f5f5f7] p-1"
             role="tablist"
             aria-label="Track record categories"
           >
@@ -689,20 +846,15 @@ export function PortfolioPage() {
               aria-labelledby="tab-competitions"
             >
               <ul className="-mx-3 grid grid-cols-1 gap-1 sm:grid-cols-2">
-                {PROFILE.competitions.map((item) => (
-                  <li key={item.title}>
-                    <a
-                      href={item.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="group flex w-full items-center gap-3 rounded-2xl p-3 text-left transition hover:bg-[#f5f5f7]"
-                    >
+                {PROFILE.competitions.map((item) => {
+                  const content = (
+                    <>
                       <img
                         src={item.logo}
                         alt={item.title}
                         width={40}
                         height={40}
-                        className={`size-10 shrink-0 rounded-xl bg-white ring-1 ring-black/[0.06] ${
+                        className={`size-10 shrink-0 rounded-xl bg-white shadow-[0_1px_2px_rgba(0,0,0,0.05)] ring-1 ring-black/[0.08] ${
                           item.logoFit === "contain"
                             ? "object-contain p-1.5"
                             : "object-cover"
@@ -719,10 +871,29 @@ export function PortfolioPage() {
                           {item.project}
                         </p>
                       </div>
-                      <DiagonalArrow />
-                    </a>
-                  </li>
-                ))}
+                      {item.href && <DiagonalArrow />}
+                    </>
+                  );
+
+                  return (
+                    <li key={item.title}>
+                      {item.href ? (
+                        <a
+                          href={item.href}
+                          target="_blank"
+                          rel="noopener noreferrer"
+                          className="group flex w-full items-center gap-3 rounded-2xl p-3 text-left transition hover:bg-[#f5f5f7]"
+                        >
+                          {content}
+                        </a>
+                      ) : (
+                        <div className="flex w-full items-center gap-3 rounded-2xl p-3 text-left">
+                          {content}
+                        </div>
+                      )}
+                    </li>
+                  );
+                })}
               </ul>
             </div>
           ) : (

@@ -144,13 +144,30 @@ export const DATA = {
   ],
   hackathons: [
     {
-      title: "2026 Bittensor Global Hackathon",
+      title: "Bittensor Global Hackathon 2026",
       location: "Global (Online)",
-      dates: "Track 1: Build a Subnet (In Progress) · 2026 - 2027",
-      logoUrl: "/hackquest.svg",
+      dates: "Track 1 · Ongoing (Checkpoint #2) · Dec 2026 - Jan 2027",
+      logoUrl: "/bittensor.svg",
       description:
-        "Building Vantage, an adversarial geo-vantage threat and anti-cloaking cybersecurity subnet on Bittensor (Track 1) featuring Hard Gate rewards, /24 Sybil defense, and pre-click drainer intelligence.",
+        "Building Vantage (Subnet 682 live on Finney Testnet), a Hybrid Rust + Python Bittensor v11 geo-vantage threat and anti-cloaking cybersecurity subnet with Hard Gate rewards, /24 Sybil defense, and pre-click drainer intelligence.",
       github: "https://github.com/wakhidpangestu/vantage-subnet",
+    },
+    {
+      title: "BNB Privacy Hackathon (Zama Track)",
+      location: "Global (Online)",
+      dates: "Ongoing · Dec 2026 - Jan 2027",
+      logoUrl: "/bnbchain.svg",
+      description:
+        "Building Kerb on BNB Smart Chain, combining a Blind FHE Policy Firewall, Post-Quantum W-OTS+ Guardian, Noir ZK Vendor Gate, and ERC-7984 confidential vault for autonomous AI agents.",
+    },
+    {
+      title: "IMPHNEN Hackathon 303",
+      location: "Indonesia (Online)",
+      dates: "Top Final #7 (Fase 2, Skor 414.7) · Only Solo in Top 10 · Final Pending",
+      logoUrl: "/imphnen.png",
+      description:
+        "Built R303 (JUDOLRADAR OS), a passive cyber OSINT and anti-judol workbench indexing 1.88M+ TrustPositif domains. Ranked #7 in Fase 2 (414.7) as the only solo entry in the Top 10 of 40 advancing teams; final winner announcement pending.",
+      github: "https://github.com/wakhidpangestu/R303",
     },
     {
       title: "GDGoC ITB STACK 2026",
@@ -162,13 +179,13 @@ export const DATA = {
       github: "https://github.com/wakhidpangestu/guyub",
     },
     {
-      title: "IMPHNEN Hackathon 303",
-      location: "Indonesia (Online)",
-      dates: "Top Final #7 (Fase 2, Skor 414,7) · Only Solo in Top 10 · Final Pending",
-      logoUrl: "/imphnen.png",
+      title: "UINIC 8.0 - Web Development Competition",
+      location: "Yogyakarta, Indonesia",
+      dates: "#9 Top Semifinalist · 2026",
+      logoUrl: "/uinic.svg",
       description:
-        "Built R303 (JUDOLRADAR OS), a passive cyber OSINT and anti-judol workbench indexing 1.88M+ TrustPositif domains. Ranked #7 in Fase 2 (414.7) as the only solo entry in the Top 10 of 40 advancing teams; final winner announcement pending.",
-      github: "https://github.com/wakhidpangestu/R303",
+        "Led team Veritas to build Zaky, a federated zakat distribution verification network with 4-eyes segregation, append-only hash-chain audit trails, Ed25519 attestation, and an interactive 3D office simulation.",
+      github: "https://github.com/wakhidpangestu/zaky",
     },
     {
       title: "LOGICODIX 2026",
@@ -178,15 +195,6 @@ export const DATA = {
       description:
         "Built ZAP (Zero Answer Policy) with team unindra_coders-a Socratic cognitive AI math tutor and real-time 3D interactive whiteboard powered by Three.js/WebGL and SymPy deterministic verification.",
       github: "https://github.com/wakhidpangestu/ZAP",
-    },
-    {
-      title: "UINIC 8.0 - Web Development Competition",
-      location: "Yogyakarta, Indonesia",
-      dates: "#9 Top Semifinalist · 2026",
-      logoUrl: "/uinic.png",
-      description:
-        "Led team Veritas to build Zaky, a federated zakat distribution verification network with 4-eyes segregation, append-only hash-chain audit trails, Ed25519 attestation, and an interactive 3D office simulation.",
-      github: "https://github.com/wakhidpangestu/zaky",
     },
     {
       title: "ETHJKT Hackathon",

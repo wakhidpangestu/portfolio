@@ -47,15 +47,17 @@ export default function HackathonsSection() {
               <p className="mt-3 max-w-xl text-sm leading-relaxed text-muted-foreground">
                 {hackathon.description}
               </p>
-              <a
-                href={hackathon.github}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-4 inline-flex items-center gap-2 rounded-md border border-border px-3 py-1.5 text-xs font-medium transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
-              >
-                <Github className="size-3.5" aria-hidden />
-                GitHub
-              </a>
+              {"github" in hackathon && hackathon.github && (
+                <a
+                  href={hackathon.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="mt-4 inline-flex items-center gap-2 rounded-md border border-border px-3 py-1.5 text-xs font-medium transition-colors hover:bg-muted focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring"
+                >
+                  <Github className="size-3.5" aria-hidden />
+                  GitHub
+                </a>
+              )}
             </article>
           ))}
         </div>

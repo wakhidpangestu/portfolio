@@ -35,9 +35,17 @@ export interface CompetitionItem {
   title: string;
   placement: string;
   project: string;
-  href: string;
+  href?: string;
   logo: string;
   logoFit?: "cover" | "contain";
+}
+
+export type StatIconName = "trophy" | "graduation" | "calendar" | "medal";
+
+export interface StatItem {
+  icon: StatIconName;
+  value: string;
+  label: string;
 }
 
 export interface CertificationItem {
@@ -185,11 +193,16 @@ export const PROFILE = {
       },
     ],
     stats: [
-      { emoji: "🏆", value: "4x", label: "National top semifinals" },
-      { emoji: "🎓", value: "10", label: "Verified credentials" },
-      { emoji: "🗓️", value: "2+", label: "Years of experience" },
-    ],
+      { icon: "trophy", value: "4x", label: "National top semifinals" },
+      { icon: "graduation", value: "10", label: "Verified credentials" },
+      { icon: "calendar", value: "2+", label: "Years of experience" },
+    ] as StatItem[],
   },
+  trackRecordStats: [
+    { icon: "trophy", value: "3x", label: "Hackathon wins" },
+    { icon: "medal", value: "1", label: "First-place award" },
+    { icon: "calendar", value: "2+", label: "Years of experience" },
+  ] as StatItem[],
   experiences: [
     {
       company: "ZenLab Studio",
@@ -435,12 +448,27 @@ export const PROFILE = {
   ] as ProjectItem[],
   competitions: [
     {
-      title: "2026 Bittensor Global Hackathon",
-      placement: "Track 1: Build a Subnet · NetUID 682",
-      project: "Vantage",
+      title: "Bittensor Global Hackathon 2026",
+      placement: "Track 1 · Ongoing (Checkpoint #2) · Dec 2026 - Jan 2027",
+      project: "Vantage (Subnet 682 · Rust + Python v11)",
       href: "https://vantage-subnet.vercel.app",
-      logo: "/hackquest.svg",
-      logoFit: "contain",
+      logo: "/bittensor.svg",
+      logoFit: "cover",
+    },
+    {
+      title: "BNB Privacy Hackathon (Zama Track)",
+      placement: "Ongoing · Dec 2026 - Jan 2027",
+      project: "Kerb (FHE Firewall, W-OTS+, Noir ZK, ERC-7984)",
+      logo: "/bnbchain.svg",
+      logoFit: "cover",
+    },
+    {
+      title: "IMPHNEN Hackathon 303",
+      placement: "Top Final #7 (Fase 2, Skor 414.7) · Only Solo in Top 10 · Final Pending",
+      project: "R303 / JUDOLRADAR OS",
+      href: "https://github.com/wakhidpangestu/R303",
+      logo: "/imphnen.png",
+      logoFit: "cover",
     },
     {
       title: "GDGoC ITB STACK 2026",
@@ -449,14 +477,6 @@ export const PROFILE = {
       href: "https://guyubapp.web.id",
       logo: "/gdg.svg",
       logoFit: "contain",
-    },
-    {
-      title: "IMPHNEN Hackathon 303",
-      placement: "Top Final #7 (Fase 2, Skor 414,7) · Only Solo in Top 10 · Final Pending",
-      project: "R303 / JUDOLRADAR OS",
-      href: "https://github.com/wakhidpangestu/R303",
-      logo: "/imphnen.png",
-      logoFit: "cover",
     },
     {
       title: "UINIC 8.0 Web Development",

@@ -301,8 +301,12 @@ export const CV_DATA = {
   ] as CvEducation[],
   competitionsAndCertifications: [
     {
-      lead: "Track 1 Participant (NetUID 682)",
-      detail: "2026 Bittensor Global Hackathon (Build a Subnet) | Project: Vantage",
+      lead: "Track 1 Participant (Ongoing - Checkpoint #2, NetUID 682)",
+      detail: "Bittensor Global Hackathon 2026 (Dec 2026 - Jan 2027) | Project: Vantage",
+    },
+    {
+      lead: "Zama Track Participant (Ongoing)",
+      detail: "BNB Privacy Hackathon (Dec 2026 - Jan 2027) | Project: Kerb",
     },
     {
       lead: "Top Final #7 (Score 414.7, Only Solo in Top 10; Final Pending)",
