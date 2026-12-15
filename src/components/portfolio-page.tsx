@@ -9,7 +9,7 @@ import {
   type StatIconName,
 } from "@/data/profile";
 import { AnimatePresence, motion } from "motion/react";
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 
 function RichSegments({ segments }: { segments: RichTextSegment[] }) {
   return (
@@ -147,6 +147,42 @@ function InstagramGlyph({ className = "size-5" }: { className?: string }) {
       <rect x="2.5" y="2.5" width="19" height="19" rx="5" />
       <circle cx="12" cy="12" r="4" />
       <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none" />
+    </svg>
+  );
+}
+
+function DocumentGlyph({ className = "size-4" }: { className?: string }) {
+  return (
+    <svg
+      aria-hidden="true"
+      className={className}
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="1.8"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      viewBox="0 0 24 24"
+    >
+      <path d="M14 2.5H7a2.5 2.5 0 0 0-2.5 2.5v14A2.5 2.5 0 0 0 7 21.5h10a2.5 2.5 0 0 0 2.5-2.5V8L14 2.5Z" />
+      <path d="M14 2.5V8h5.5" />
+      <path d="M8.5 13h7M8.5 16.5h4.5" />
+    </svg>
+  );
+}
+
+function ChevronDownGlyph({ className = "size-3.5" }: { className?: string }) {
+  return (
+    <svg
+      aria-hidden="true"
+      className={className}
+      fill="none"
+      stroke="currentColor"
+      strokeWidth="2"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+      viewBox="0 0 16 16"
+    >
+      <path d="m4 6 4 4 4-4" />
     </svg>
   );
 }
@@ -289,6 +325,8 @@ export function PortfolioPage() {
   const [selectedProject, setSelectedProject] = useState<ProjectItem | null>(
     null
   );
+  const [isPaperMenuOpen, setIsPaperMenuOpen] = useState(false);
+  const paperSelectorRef = useRef<HTMLDivElement | null>(null);
   const [lightboxImage, setLightboxImage] = useState<{
     src: string;
     alt: string;
@@ -297,9 +335,20 @@ export function PortfolioPage() {
     "competitions"
   );
 
+  const openProjectModal = (project: ProjectItem) => {
+    setIsPaperMenuOpen(false);
+    setSelectedProject(project);
+  };
+
+  const closeProjectModal = () => {
+    setIsPaperMenuOpen(false);
+    setSelectedProject(null);
+  };
+
   useEffect(() => {
     const onKeyDown = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
+        setIsPaperMenuOpen(false);
         setSelectedProject(null);
         setLightboxImage(null);
       }
@@ -307,6 +356,20 @@ export function PortfolioPage() {
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
   }, []);
+
+  useEffect(() => {
+    if (!isPaperMenuOpen) return;
+    const onPointerDown = (e: PointerEvent) => {
+      if (
+        paperSelectorRef.current &&
+        !paperSelectorRef.current.contains(e.target as Node)
+      ) {
+        setIsPaperMenuOpen(false);
+      }
+    };
+    document.addEventListener("pointerdown", onPointerDown);
+    return () => document.removeEventListener("pointerdown", onPointerDown);
+  }, [isPaperMenuOpen]);
 
   const visibleProjects = PROFILE.projects;
 
@@ -695,7 +758,7 @@ export function PortfolioPage() {
               <li key={project.id}>
                 <button
                   type="button"
-                  onClick={() => setSelectedProject(project)}
+                  onClick={() => openProjectModal(project)}
                   title={project.description}
                   className="flex h-full w-full cursor-pointer items-center gap-3 rounded-2xl bg-[#f5f5f7] p-3 text-left transition hover:bg-[#ebebef]"
                 >
@@ -1197,7 +1260,7 @@ export function PortfolioPage() {
             animate={{ opacity: 1 }}
             exit={{ opacity: 0 }}
             transition={{ duration: 0.16 }}
-            onClick={() => setSelectedProject(null)}
+            onClick={closeProjectModal}
             className="fixed inset-0 z-[60] flex items-center justify-center bg-black/30 p-4 backdrop-blur-sm"
             role="dialog"
             aria-modal="true"
@@ -1209,7 +1272,7 @@ export function PortfolioPage() {
               exit={{ opacity: 0, scale: 0.96, y: 8 }}
               transition={{ duration: 0.18 }}
               onClick={(e) => e.stopPropagation()}
-              className="w-full max-w-md rounded-[28px] bg-white p-6 shadow-2xl ring-1 ring-black/[0.06]"
+              className="max-h-[calc(100vh-2rem)] w-full max-w-md overflow-y-auto rounded-[28px] bg-white p-6 shadow-2xl ring-1 ring-black/[0.06]"
             >
               <div className="flex items-start justify-between gap-4">
                 <div className="flex items-center gap-3">
@@ -1240,7 +1303,7 @@ export function PortfolioPage() {
                 </div>
                 <button
                   type="button"
-                  onClick={() => setSelectedProject(null)}
+                  onClick={closeProjectModal}
                   aria-label="Close modal"
                   className="grid size-8 cursor-pointer place-items-center rounded-full bg-[#f5f5f7] text-[#6e6e73] transition hover:bg-[#ebebef] hover:text-[#1d1d1f]"
                 >
@@ -1271,33 +1334,106 @@ export function PortfolioPage() {
                 ))}
               </div>
 
-              {(selectedProject.website || selectedProject.github) && (
-                <div className="mt-6 flex flex-wrap gap-2.5">
-                  {selectedProject.website && (
-                    <a
-                      href={selectedProject.website}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex h-10 items-center gap-2 rounded-full bg-[#1d1d1f] px-4 text-sm font-medium text-white transition hover:bg-black"
-                    >
-                      Visit live site ↗
-                    </a>
-                  )}
-                  {selectedProject.github && (
-                    <a
-                      href={selectedProject.github}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className={
-                        selectedProject.website
-                          ? "inline-flex h-10 items-center gap-2 rounded-full bg-white px-4 text-sm font-medium text-[#1d1d1f] ring-1 ring-black/10 transition hover:ring-black/25"
-                          : "inline-flex h-10 items-center gap-2 rounded-full bg-[#1d1d1f] px-4 text-sm font-medium text-white transition hover:bg-black"
-                      }
-                    >
-                      <GithubGlyph className="size-4" />
-                      GitHub
-                    </a>
-                  )}
+              {(selectedProject.website ||
+                selectedProject.github ||
+                (selectedProject.papers && selectedProject.papers.length > 0)) && (
+                <div ref={paperSelectorRef} className="mt-6">
+                  <div className="flex flex-wrap gap-2.5">
+                    {selectedProject.website && (
+                      <a
+                        href={selectedProject.website}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="inline-flex h-10 items-center gap-2 rounded-full bg-[#1d1d1f] px-4 text-sm font-medium text-white transition hover:bg-black"
+                      >
+                        Visit live site ↗
+                      </a>
+                    )}
+                    {selectedProject.github && (
+                      <a
+                        href={selectedProject.github}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className={
+                          selectedProject.website
+                            ? "inline-flex h-10 items-center gap-2 rounded-full bg-white px-4 text-sm font-medium text-[#1d1d1f] ring-1 ring-black/10 transition hover:ring-black/25"
+                            : "inline-flex h-10 items-center gap-2 rounded-full bg-[#1d1d1f] px-4 text-sm font-medium text-white transition hover:bg-black"
+                        }
+                      >
+                        <GithubGlyph className="size-4" />
+                        GitHub
+                      </a>
+                    )}
+                    {selectedProject.papers && selectedProject.papers.length > 0 && (
+                      <button
+                        type="button"
+                        onClick={() => setIsPaperMenuOpen((prev) => !prev)}
+                        aria-expanded={isPaperMenuOpen}
+                        aria-haspopup="menu"
+                        className={
+                          selectedProject.website || selectedProject.github
+                            ? "inline-flex h-10 cursor-pointer items-center gap-2 rounded-full bg-white px-4 text-sm font-medium text-[#1d1d1f] ring-1 ring-black/10 transition hover:ring-black/25"
+                            : "inline-flex h-10 cursor-pointer items-center gap-2 rounded-full bg-[#1d1d1f] px-4 text-sm font-medium text-white transition hover:bg-black"
+                        }
+                      >
+                        <DocumentGlyph className="size-4" />
+                        Research Paper
+                        <ChevronDownGlyph
+                          className={`size-3.5 transition-transform duration-200 ${
+                            isPaperMenuOpen ? "rotate-180" : ""
+                          }`}
+                        />
+                      </button>
+                    )}
+                  </div>
+
+                  <AnimatePresence initial={false}>
+                    {isPaperMenuOpen &&
+                      selectedProject.papers &&
+                      selectedProject.papers.length > 0 && (
+                        <motion.div
+                          initial={{ opacity: 0, height: 0 }}
+                          animate={{ opacity: 1, height: "auto" }}
+                          exit={{ opacity: 0, height: 0 }}
+                          transition={{
+                            duration: 0.18,
+                            ease: [0.22, 1, 0.36, 1],
+                          }}
+                          className="overflow-hidden"
+                        >
+                          <div
+                            role="menu"
+                            aria-label={`${selectedProject.name} research paper versions`}
+                            className="mt-3 flex flex-col gap-1.5 rounded-2xl bg-[#f5f5f7] p-1.5 ring-1 ring-black/[0.05]"
+                          >
+                            <p className="px-2.5 pt-1 text-[11px] font-medium uppercase tracking-[0.08em] text-[#86868b]">
+                              Select language
+                            </p>
+                            {selectedProject.papers.map((paper) => (
+                              <a
+                                key={paper.href}
+                                href={paper.href}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                role="menuitem"
+                                className="group flex items-center justify-between gap-3 rounded-xl bg-white px-3.5 py-2.5 text-sm font-medium text-[#1d1d1f] shadow-[0_1px_2px_rgba(0,0,0,0.04)] ring-1 ring-black/[0.05] transition hover:bg-[#fafafa] active:scale-[0.99]"
+                              >
+                                <span className="flex min-w-0 items-center gap-2.5">
+                                  <span className="grid size-7 shrink-0 place-items-center rounded-lg bg-[#f5f5f7] text-[#1d1d1f]">
+                                    <DocumentGlyph className="size-3.5" />
+                                  </span>
+                                  <span className="truncate">{paper.label}</span>
+                                </span>
+                                <span className="flex shrink-0 items-center gap-1.5 text-xs font-medium text-[#6e6e73]">
+                                  <span>PDF</span>
+                                  <DiagonalArrow className="size-3.5" />
+                                </span>
+                              </a>
+                            ))}
+                          </div>
+                        </motion.div>
+                      )}
+                  </AnimatePresence>
                 </div>
               )}
             </motion.div>

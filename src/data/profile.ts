@@ -17,6 +17,11 @@ export interface ExperienceItem {
   tech: string[];
 }
 
+export interface ProjectPaper {
+  label: string;
+  href: string;
+}
+
 export interface ProjectItem {
   id: string;
   name: string;
@@ -28,6 +33,7 @@ export interface ProjectItem {
   badge?: string;
   website?: string;
   github?: string;
+  papers?: ProjectPaper[];
   tags: string[];
 }
 
@@ -344,6 +350,10 @@ export const PROFILE = {
       icon: "/kerb.png",
       iconFit: "cover",
       badge: "BNB Privacy Hackathon · Zama Track",
+      papers: [
+        { label: "English Version (EN)", href: "/papers/kerb-paper-en.pdf" },
+        { label: "Bahasa Indonesia (ID)", href: "/papers/kerb-paper-id.pdf" },
+      ],
       tags: ["Zama FHEVM", "Noir ZK", "Solidity", "Hardhat", "W-OTS+ PQC", "RIP-7212", "ERC-7984", "MCP / B402"],
     },
     {
