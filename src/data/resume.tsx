@@ -82,7 +82,7 @@ export const DATA = {
       description:
         "Privacy-preserving security architecture for autonomous AI Agents (ERC-8004 / B402) on BNB Smart Chain combining a Blind FHE Policy Firewall, Post-Quantum W-OTS+ Guardian, Noir ZK Vendor Gate, RIP-7212 Passkey, and an ERC-7984 cUSDT Vault.",
       tags: ["Zama FHEVM", "Noir ZK", "Solidity", "Hardhat", "W-OTS+ PQC", "RIP-7212", "ERC-7984"],
-      image: "/kerb.svg",
+      image: "/kerb.png",
     },
     {
       title: "KawanKampus",
@@ -99,7 +99,7 @@ export const DATA = {
       description:
         "Vertically integrated managed marketplace for home and office mechanical and IT services (Track A: IT laptop and PC B2B maintenance; Track B: AC service and recurring preventive care), combining a free 1-month technician bootcamp (Junior Certified to Full Certified after 30 to 40 orders) with B2C on-demand and B2B retainers, escrow, photo before-after SOP, and 7 to 30 day in-app warranty.",
       tags: ["Next.js PWA", "Supabase", "PostgreSQL", "QRIS Escrow", "WhatsApp Business"],
-      image: "/teknify.svg",
+      image: "/teknify.png",
     },
     {
       title: "ZAP (Zero Answer Policy)",
@@ -107,7 +107,7 @@ export const DATA = {
       description:
         "Socratic cognitive AI math tutor and real-time 3D interactive whiteboard powered by Three.js/WebGL and SymPy deterministic verification-guiding students to discover solutions instead of giving away answers.",
       tags: ["Next.js", "TypeScript", "Three.js", "Python", "SymPy", "AI Tutor"],
-      image: "/zap.svg",
+      image: "/zap.png",
       github: "https://github.com/wakhidpangestu/ZAP",
       website: "https://chatzap.web.id",
     },
@@ -127,7 +127,7 @@ export const DATA = {
       description:
         "All-in-one event operations platform for communities and campus organizations unifying admin, organizer, committee, and attendee workflows in a single Flutter Web & Firebase application. Top 20 Best Project and Top Semifinalist at GDGoC ITB STACK 2026.",
       tags: ["Flutter", "Dart", "Firebase", "Cloud Functions", "Firestore"],
-      image: "/guyub.svg",
+      image: "/guyub.png",
       github: "https://github.com/wakhidpangestu/guyub",
       website: "https://guyubapp.web.id",
     },
@@ -137,7 +137,7 @@ export const DATA = {
       description:
         "A Web3 real-world asset (RWA) project built during ETHJKT. Pandu explores how onchain rails can make real-world assets easier to access and use.",
       tags: ["Web3", "RWA", "Ethereum", "Hackathon"],
-      image: "/pandu.svg",
+      image: "/pandu.png",
       github: "https://github.com/PANDUWEB3/pandu",
       website: "https://www.panduweb3.my.id",
     },

@@ -16,12 +16,14 @@ function ProjectImage({ src, alt }: { src: string; alt: string }) {
   }
 
   return (
-    <img
-      src={src}
-      alt={alt}
-      className="h-48 w-full bg-muted/30 object-contain p-8"
-      onError={() => setImageError(true)}
-    />
+    <div className="flex h-48 w-full items-center justify-center bg-muted/30 p-8">
+      <img
+        src={src}
+        alt={alt}
+        className="size-32 rounded-[28px] object-cover shadow-sm ring-1 ring-black/[0.08]"
+        onError={() => setImageError(true)}
+      />
+    </div>
   );
 }
 

@@ -22,7 +22,7 @@ function RichSegments({ segments }: { segments: RichTextSegment[] }) {
                 alt={seg.iconAlt ?? ""}
                 width={18}
                 height={18}
-                className="ml-0.5 mr-1 inline-block size-[1.1em] -translate-y-px rounded-[4px] bg-white object-contain align-middle"
+                className="ml-0.5 mr-1 inline-block size-[1.1em] -translate-y-px rounded-[4px] object-cover align-middle"
               />
             )}
             {seg.text}
@@ -216,7 +216,7 @@ export function PortfolioPage() {
                 alt={PROFILE.hero.headlineIconAlt}
                 width={44}
                 height={44}
-                className="size-9 shrink-0 rounded-[12px] bg-white object-cover shadow-[0_1px_2px_rgba(0,0,0,0.06)] ring-1 ring-black/[0.08] sm:size-11"
+                className="size-9 shrink-0 rounded-[12px] object-cover shadow-[0_1px_2px_rgba(0,0,0,0.06)] ring-1 ring-black/[0.08] sm:size-11"
               />
             </span>
             {PROFILE.hero.headlineMiddle}{" "}
@@ -266,9 +266,9 @@ export function PortfolioPage() {
                         alt={logo.name}
                         width={44}
                         height={44}
-                        className={`size-11 shrink-0 rounded-[12px] bg-white shadow-[0_1px_2px_rgba(0,0,0,0.06)] ring-1 ring-black/[0.08] ${
+                        className={`size-11 shrink-0 rounded-[12px] shadow-[0_1px_2px_rgba(0,0,0,0.06)] ring-1 ring-black/[0.08] ${
                           logo.fit === "contain"
-                            ? "object-contain p-1.5"
+                            ? "bg-white object-contain p-1.5"
                             : "object-cover"
                         }`}
                       />
@@ -327,9 +327,9 @@ export function PortfolioPage() {
                   alt={org.name}
                   width={24}
                   height={24}
-                  className={`size-6 shrink-0 rounded-[7px] bg-white shadow-[0_1px_2px_rgba(0,0,0,0.05)] ring-1 ring-black/[0.08] ${
+                  className={`size-6 shrink-0 rounded-[7px] shadow-[0_1px_2px_rgba(0,0,0,0.05)] ring-1 ring-black/[0.08] ${
                     org.fit === "contain"
-                      ? "object-contain p-0.5"
+                      ? "bg-white object-contain p-0.5"
                       : "object-cover"
                   }`}
                 />
@@ -379,9 +379,9 @@ export function PortfolioPage() {
                   alt={pillar.title}
                   width={40}
                   height={40}
-                  className={`size-10 shrink-0 rounded-xl bg-white ring-1 ring-black/[0.06] ${
+                  className={`size-10 shrink-0 rounded-xl ring-1 ring-black/[0.06] ${
                     pillar.iconFit === "contain"
-                      ? "object-contain p-1.5"
+                      ? "bg-white object-contain p-1.5"
                       : "object-cover"
                   }`}
                 />
@@ -456,9 +456,9 @@ export function PortfolioPage() {
                   alt={exp.company}
                   width={40}
                   height={40}
-                  className={`size-10 shrink-0 rounded-xl bg-white ring-1 ring-black/[0.06] ${
+                  className={`size-10 shrink-0 rounded-xl ring-1 ring-black/[0.06] ${
                     exp.logoFit === "contain"
-                      ? "object-contain p-1.5"
+                      ? "bg-white object-contain p-1.5"
                       : "object-cover"
                   }`}
                 />
@@ -569,9 +569,9 @@ export function PortfolioPage() {
                     alt={project.name}
                     width={40}
                     height={40}
-                    className={`size-10 shrink-0 rounded-[12px] bg-white shadow-[0_1px_2px_rgba(0,0,0,0.06)] ring-1 ring-black/[0.08] ${
+                    className={`size-10 shrink-0 rounded-[12px] shadow-[0_1px_2px_rgba(0,0,0,0.06)] ring-1 ring-black/[0.08] ${
                       project.iconFit === "contain"
-                        ? "object-contain p-1"
+                        ? "bg-white object-contain p-1"
                         : "object-cover"
                     }`}
                   />
@@ -1047,9 +1047,9 @@ export function PortfolioPage() {
                     alt={selectedProject.name}
                     width={44}
                     height={44}
-                    className={`size-11 shrink-0 rounded-[12px] bg-white shadow-[0_1px_2px_rgba(0,0,0,0.06)] ring-1 ring-black/[0.08] ${
+                    className={`size-11 shrink-0 rounded-[12px] shadow-[0_1px_2px_rgba(0,0,0,0.06)] ring-1 ring-black/[0.08] ${
                       selectedProject.iconFit === "contain"
-                        ? "object-contain p-1.5"
+                        ? "bg-white object-contain p-1.5"
                         : "object-cover"
                     }`}
                   />

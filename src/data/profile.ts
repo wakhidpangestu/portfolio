@@ -106,14 +106,14 @@ export const PROFILE = {
   marqueeLogos: [
     { name: "ZenLab Studio", src: "/zenlab.svg", fit: "cover" as const },
     { name: "Vantage (Bittensor)", src: "/vantage.svg", fit: "cover" as const },
-    { name: "Kerb", src: "/kerb.svg", fit: "cover" as const },
+    { name: "Kerb", src: "/kerb.png", fit: "cover" as const },
     { name: "KawanKampus", src: "/kawankampus.svg", fit: "cover" as const },
-    { name: "Teknify", src: "/teknify.svg", fit: "cover" as const },
+    { name: "Teknify", src: "/teknify.png", fit: "cover" as const },
     { name: "GDGoC ITB STACK 2026", src: "/gdg.svg", fit: "contain" as const },
-    { name: "ZAP (Zero Answer Policy)", src: "/zap.svg", fit: "cover" as const },
+    { name: "ZAP (Zero Answer Policy)", src: "/zap.png", fit: "cover" as const },
     { name: "Zaky", src: "/zaky.svg", fit: "cover" as const },
-    { name: "Guyub", src: "/guyub.svg", fit: "cover" as const },
-    { name: "Pandu Web3", src: "/pandu.svg", fit: "cover" as const },
+    { name: "Guyub", src: "/guyub.png", fit: "cover" as const },
+    { name: "Pandu Web3", src: "/pandu.png", fit: "cover" as const },
     { name: "R303 (JUDOLRADAR OS)", src: "/r303.svg", fit: "cover" as const },
     { name: "LOGICODIX 2026", src: "/logicodix.png", fit: "contain" as const },
     { name: "UINIC 8.0", src: "/uinic.svg", fit: "cover" as const },
@@ -122,7 +122,7 @@ export const PROFILE = {
   workedIn: [
     { name: "ZenLab Studio", logo: "/zenlab.svg", fit: "cover" as const },
     { name: "Dicoding UNINDRA", logo: "/dicoding.png", fit: "contain" as const },
-    { name: "Teknify.id", logo: "/teknify.svg", fit: "cover" as const },
+    { name: "Teknify.id", logo: "/teknify.png", fit: "cover" as const },
     { name: "Ethereum Jakarta", logo: "/ethjkt.jpg", fit: "cover" as const },
     { name: "GDGoC ITB", logo: "/gdg.svg", fit: "contain" as const },
     { name: "UNINDRA", logo: "/unindra.png", fit: "contain" as const },
@@ -216,7 +216,7 @@ export const PROFILE = {
           { text: "Launched a minimalist branded bio-link hub (" },
           { text: "link.zenlabstudio.biz.id", href: "https://link.zenlabstudio.biz.id" },
           { text: ") and expanded into on-demand gadget diagnostics and repair via " },
-          { text: "Teknify.id", bold: true, icon: "/teknify.svg", iconAlt: "Teknify.id" },
+          { text: "Teknify.id", bold: true, icon: "/teknify.png", iconAlt: "Teknify.id" },
           { text: "." },
         ],
         [
@@ -328,7 +328,7 @@ export const PROFILE = {
       tagline: "Blind FHE policy firewall & PQ vault for autonomous AI agents.",
       description:
         "Privacy-preserving security architecture for autonomous AI Agents (ERC-8004 / B402) on BNB Smart Chain. Combines a Blind FHE Policy Firewall, Post-Quantum W-OTS+ Guardian, Noir ZK Vendor Gate, RIP-7212 Passkey authentication, and an ERC-7984 cUSDT Vault.",
-      icon: "/kerb.svg",
+      icon: "/kerb.png",
       iconFit: "cover",
       badge: "BNB Privacy Hackathon · Zama Track",
       tags: ["Zama FHEVM", "Noir ZK", "Solidity", "Hardhat", "W-OTS+ PQC", "RIP-7212", "ERC-7984", "MCP / B402"],
@@ -351,7 +351,7 @@ export const PROFILE = {
       tagline: "Managed marketplace for mechanical & IT services (Q1 2027).",
       description:
         "Vertically integrated managed marketplace for home and office mechanical and IT services (Track A: IT laptop and PC B2B maintenance; Track B: AC service and recurring preventive care). Combines a free 1-month technician bootcamp (Junior Certified upgrading to Full Certified after 30 to 40 orders) with B2C on-demand and B2B retainer contracts, escrow, photo before-after SOP, and 7 to 30 day in-app warranty. Planned Q1 2027 launch (teknify.web.id to teknify.id).",
-      icon: "/teknify.svg",
+      icon: "/teknify.png",
       iconFit: "cover",
       badge: "Planned MVP · Q1 2027",
       tags: ["Next.js PWA", "Supabase", "PostgreSQL", "QRIS Escrow", "WhatsApp Business"],
@@ -386,7 +386,7 @@ export const PROFILE = {
       tagline: "Community & campus event operations with Merkle proof.",
       description:
         "All-in-one event operations and transparent community platform unifying admin, organizer, committee, and attendee workflows with Merkle certificate verification across web and mobile. Selected among Top 20 Best Projects and Top Semifinalists at GDGoC ITB STACK 2026.",
-      icon: "/guyub.svg",
+      icon: "/guyub.png",
       iconFit: "cover",
       badge: "GDGoC ITB STACK 2026 · Top 20 Best Project & Top Semifinalist",
       website: "https://guyubapp.web.id",
@@ -412,7 +412,7 @@ export const PROFILE = {
       tagline: "Socratic AI math tutor and real-time 3D whiteboard.",
       description:
         "Socratic cognitive AI math tutor and real-time 3D interactive whiteboard powered by Three.js/WebGL and SymPy deterministic verification, guiding students to discover solutions step by step instead of handing out answers.",
-      icon: "/zap.svg",
+      icon: "/zap.png",
       iconFit: "cover",
       badge: "LOGICODIX 2026 · #10 Top Semifinalist",
       website: "https://chatzap.web.id",
@@ -425,7 +425,7 @@ export const PROFILE = {
       tagline: "Web3 real-world asset (RWA) rails on Ethereum.",
       description:
         "A Web3 real-world asset (RWA) prototype built during ETHJKT exploring how onchain rails can make real-world assets more accessible, transparent, and composable.",
-      icon: "/pandu.svg",
+      icon: "/pandu.png",
       iconFit: "cover",
       badge: "ETHJKT Hackathon 2026 · #12",
       website: "https://www.panduweb3.my.id",

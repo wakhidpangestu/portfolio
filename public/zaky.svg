@@ -1,31 +1,90 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="80" height="80" viewBox="0 0 80 80" preserveAspectRatio="xMidYMid meet" fill="none">
   <defs>
-    <linearGradient id="zk-bg" x1="12" y1="4" x2="54" y2="62" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#0B5A44"/>
-      <stop offset="52%" stop-color="#063D2E"/>
-      <stop offset="100%" stop-color="#03241B"/>
+    <linearGradient id="zk-bg" x1="16" y1="4" x2="64" y2="78" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F4837"/>
+      <stop offset="48%" stop-color="#07271E"/>
+      <stop offset="100%" stop-color="#03130E"/>
     </linearGradient>
-    <linearGradient id="zk-rim" x1="32" y1="1.5" x2="32" y2="62.5" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.26"/>
-      <stop offset="55%" stop-color="#6EE7B7" stop-opacity="0.08"/>
-      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    <linearGradient id="zk-rim" x1="40" y1="1.5" x2="40" y2="78.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.34"/>
+      <stop offset="25%" stop-color="#6EE7B7" stop-opacity="0.16"/>
+      <stop offset="76%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#6EE7B7" stop-opacity="0.10"/>
     </linearGradient>
-    <radialGradient id="zk-glow" cx="32" cy="32" r="18" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#34D399" stop-opacity="0.28"/>
-      <stop offset="100%" stop-color="#34D399" stop-opacity="0"/>
+    <radialGradient id="zk-aura" cx="40" cy="40" r="26" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#34D399" stop-opacity="0.45"/>
+      <stop offset="55%" stop-color="#10B981" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#047857" stop-opacity="0"/>
     </radialGradient>
-    <linearGradient id="zk-star" x1="32" y1="14" x2="32" y2="50" gradientUnits="userSpaceOnUse">
-      <stop offset="0%" stop-color="#FFFFFF"/>
-      <stop offset="100%" stop-color="#D1FAE5"/>
+    <linearGradient id="zk-vault" x1="18" y1="14" x2="62" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#195945"/>
+      <stop offset="50%" stop-color="#0B2E24"/>
+      <stop offset="100%" stop-color="#051812"/>
     </linearGradient>
+    <linearGradient id="zk-band-a" x1="40" y1="14" x2="40" y2="66" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="52%" stop-color="#D1FAE5"/>
+      <stop offset="100%" stop-color="#7FD9B3"/>
+    </linearGradient>
+    <linearGradient id="zk-band-b" x1="14" y1="40" x2="66" y2="40" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ECFDF5"/>
+      <stop offset="50%" stop-color="#A7F3D0"/>
+      <stop offset="100%" stop-color="#5EC89E"/>
+    </linearGradient>
+    <linearGradient id="zk-core-glow" x1="40" y1="26" x2="40" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A7F3D0"/>
+      <stop offset="55%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#059669"/>
+    </linearGradient>
+    <clipPath id="zk-weave-over">
+      <rect x="18" y="18" width="16" height="16"/>
+      <rect x="46" y="18" width="16" height="16"/>
+      <rect x="18" y="46" width="16" height="16"/>
+      <rect x="46" y="46" width="16" height="16"/>
+    </clipPath>
   </defs>
-  <rect width="64" height="64" fill="url(#zk-bg)"/>
-  <rect x="1.5" y="1.5" width="61" height="61" rx="13" stroke="url(#zk-rim)" stroke-width="1"/>
-  <circle cx="32" cy="32" r="18" fill="url(#zk-glow)"/>
-  <!-- Architectural Rub-el-Hizb cryptographic attestation seal -->
-  <rect x="19.5" y="19.5" width="25" height="25" rx="2.6" stroke="url(#zk-star)" stroke-width="2.8"/>
-  <rect x="19.5" y="19.5" width="25" height="25" rx="2.6" stroke="url(#zk-star)" stroke-width="2.8" transform="rotate(45 32 32)"/>
-  <!-- Faceted emerald verification keystone -->
-  <path d="M32 25.6L38.4 32L32 38.4L25.6 32L32 25.6Z" fill="#34D399"/>
-  <path d="M32 25.6L38.4 32H32V25.6Z" fill="#A7F3D0"/>
+
+  <!-- Deep forest-obsidian squircle surface -->
+  <rect width="80" height="80" fill="url(#zk-bg)"/>
+  <path d="M40 0V80M0 40H80" stroke="#A7F3D0" stroke-opacity="0.045" stroke-width="0.75"/>
+  <rect x="1.5" y="1.5" width="77" height="77" rx="16.5" stroke="url(#zk-rim)" stroke-width="1.2"/>
+
+  <!-- Emerald cryptographic aura -->
+  <circle cx="40" cy="40" r="26" fill="url(#zk-aura)"/>
+
+  <!-- Outer recessed dark-glass Rub el Hizb vault body -->
+  <rect x="20.5" y="20.5" width="39" height="39" rx="4.5" fill="url(#zk-vault)" stroke="#A7F3D0" stroke-opacity="0.26" stroke-width="0.9"/>
+  <rect x="20.5" y="20.5" width="39" height="39" rx="4.5" fill="url(#zk-vault)" stroke="#A7F3D0" stroke-opacity="0.26" stroke-width="0.9" transform="rotate(45 40 40)"/>
+
+  <!-- 1. Axis-aligned interlocking vault square frame -->
+  <path fill-rule="evenodd" d="
+    M 23.8 20.5 H 56.2 Q 59.5 20.5 59.5 23.8 V 56.2 Q 59.5 59.5 56.2 59.5 H 23.8 Q 20.5 59.5 20.5 56.2 V 23.8 Q 20.5 20.5 23.8 20.5 Z
+    M 27.0 25.2 Q 25.2 25.2 25.2 27.0 V 53.0 Q 25.2 54.8 27.0 54.8 H 53.0 Q 54.8 54.8 54.8 53.0 V 27.0 Q 54.8 25.2 53.0 25.2 Z
+  " fill="url(#zk-band-a)"/>
+
+  <!-- Diagonal interlocking vault square frame -->
+  <g transform="rotate(45 40 40)">
+    <path fill-rule="evenodd" d="
+      M 23.8 20.5 H 56.2 Q 59.5 20.5 59.5 23.8 V 56.2 Q 59.5 59.5 56.2 59.5 H 23.8 Q 20.5 59.5 20.5 56.2 V 23.8 Q 20.5 20.5 23.8 20.5 Z
+      M 27.0 25.2 Q 25.2 25.2 25.2 27.0 V 53.0 Q 25.2 54.8 27.0 54.8 H 53.0 Q 54.8 54.8 54.8 53.0 V 27.0 Q 54.8 25.2 53.0 25.2 Z
+    " fill="url(#zk-band-b)" stroke="#051F17" stroke-width="1.35" stroke-linejoin="round"/>
+  </g>
+
+  <!-- 2. True over-under woven interlock corners -->
+  <g clip-path="url(#zk-weave-over)">
+    <path fill-rule="evenodd" d="
+      M 23.8 20.5 H 56.2 Q 59.5 20.5 59.5 23.8 V 56.2 Q 59.5 59.5 56.2 59.5 H 23.8 Q 20.5 59.5 20.5 56.2 V 23.8 Q 20.5 20.5 23.8 20.5 Z
+      M 27.0 25.2 Q 25.2 25.2 25.2 27.0 V 53.0 Q 25.2 54.8 27.0 54.8 H 53.0 Q 54.8 54.8 54.8 53.0 V 27.0 Q 54.8 25.2 53.0 25.2 Z
+    " fill="url(#zk-band-a)" stroke="#051F17" stroke-width="1.35" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Recessed dark octagonal cryptographic vault chamber -->
+  <path d="M40 26.8 L49.3 30.7 L53.2 40 L49.3 49.3 L40 53.2 L30.7 49.3 L26.8 40 L30.7 30.7 Z" fill="#041913" stroke="url(#zk-core-glow)" stroke-opacity="0.72" stroke-width="1.15"/>
+
+  <!-- Faceted 4-plane emerald verification keystone -->
+  <polygon points="40,30.0 40,40 30.0,40" fill="#D1FAE5"/>
+  <polygon points="40,30.0 50.0,40 40,40" fill="#6EE7B7"/>
+  <polygon points="30.0,40 40,40 40,50.0" fill="#10B981"/>
+  <polygon points="50.0,40 40,50.0 40,40" fill="#047857"/>
+  <polygon points="40,35.4 44.6,40 40,44.6 35.4,40" fill="#ECFDF5" fill-opacity="0.92"/>
 </svg>
