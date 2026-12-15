@@ -1,8 +1,36 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" fill="#09090B"/>
-  <circle cx="32" cy="32" r="15" stroke="#FFFFFF" stroke-opacity="0.34" stroke-width="2.6"/>
-  <path d="M32 14.5V19M32 45V49.5M14.5 32H19M45 32H49.5" stroke="#FFFFFF" stroke-opacity="0.9" stroke-width="2.6" stroke-linecap="round"/>
-  <path d="M32 32L42.2 21.8" stroke="#10B981" stroke-width="3.2" stroke-linecap="round"/>
-  <circle cx="42.2" cy="21.8" r="2.9" fill="#10B981"/>
-  <circle cx="32" cy="32" r="2.1" fill="#FFFFFF"/>
+  <defs>
+    <linearGradient id="r3-bg" x1="10" y1="4" x2="54" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14191D"/>
+      <stop offset="52%" stop-color="#0B0E11"/>
+      <stop offset="100%" stop-color="#06080A"/>
+    </linearGradient>
+    <linearGradient id="r3-rim" x1="32" y1="1.5" x2="32" y2="62.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#94A3B8" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="r3-sweep" x1="32" y1="16" x2="45" y2="32" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#10B981" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="r3-beam" x1="32" y1="32" x2="44" y2="20" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#10B981"/>
+      <stop offset="100%" stop-color="#34D399"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" fill="url(#r3-bg)"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13" stroke="url(#r3-rim)" stroke-width="1"/>
+  <!-- Radar sweep wedge -->
+  <path d="M32 32L32 15.5A16.5 16.5 0 0 1 43.7 20.3L32 32Z" fill="url(#r3-sweep)"/>
+  <!-- Concentric rings -->
+  <circle cx="32" cy="32" r="16.5" stroke="#FFFFFF" stroke-opacity="0.26" stroke-width="2.2"/>
+  <circle cx="32" cy="32" r="9.2" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1.6"/>
+  <!-- Cardinal precision ticks -->
+  <path d="M32 12.5V17.8M32 46.2V51.5M12.5 32H17.8M46.2 32H51.5" stroke="#FFFFFF" stroke-opacity="0.92" stroke-width="2.4" stroke-linecap="round"/>
+  <!-- Sweep vector & locked target -->
+  <path d="M32 32L43.5 20.5" stroke="url(#r3-beam)" stroke-width="3" stroke-linecap="round"/>
+  <circle cx="43.5" cy="20.5" r="5" fill="#10B981" fill-opacity="0.22"/>
+  <circle cx="43.5" cy="20.5" r="3" fill="#34D399"/>
+  <circle cx="32" cy="32" r="2.4" fill="#FFFFFF"/>
 </svg>

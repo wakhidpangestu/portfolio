@@ -9,6 +9,7 @@ export default function ProjectsSection() {
       <div className="grid gap-5 sm:grid-cols-2">
         {DATA.projects.map((project) => {
           const website = "website" in project ? project.website : undefined;
+          const github = "github" in project ? project.github : undefined;
           const links = [
             ...(website
               ? [
@@ -19,11 +20,15 @@ export default function ProjectsSection() {
                   },
                 ]
               : []),
-            {
-              icon: <Github className="size-3" aria-hidden />,
-              type: "GitHub",
-              href: project.github,
-            },
+            ...(github
+              ? [
+                  {
+                    icon: <Github className="size-3" aria-hidden />,
+                    type: "GitHub",
+                    href: github,
+                  },
+                ]
+              : []),
           ];
 
           return (
@@ -34,7 +39,7 @@ export default function ProjectsSection() {
               description={project.description}
               tags={project.tags}
               image={project.image}
-              href={website ?? project.github}
+              href={website ?? github}
               links={links}
             />
           );

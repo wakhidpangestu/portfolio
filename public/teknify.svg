@@ -1,8 +1,18 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" fill="#FFFFFF"/>
-  <g transform="translate(8,8) scale(0.48)">
-    <path d="M 36 14 L 66 14 L 54 26 L 41 26 L 26 41 L 26 54 L 14 66 L 14 36 Z" fill="#111113"/>
-    <path d="M 72 18 L 82 28 L 28 82 L 18 72 Z" fill="#111113"/>
-    <path d="M 64 86 L 34 86 L 46 74 L 59 74 L 74 59 L 74 46 L 86 34 L 86 64 Z" fill="#111113"/>
-  </g>
+  <defs>
+    <linearGradient id="tk-bg" x1="32" y1="0" x2="32" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#141418"/>
+      <stop offset="55%" stop-color="#0B0B0E"/>
+      <stop offset="100%" stop-color="#070709"/>
+    </linearGradient>
+    <linearGradient id="tk-rim" x1="32" y1="1.5" x2="32" y2="62.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.22"/>
+      <stop offset="50%" stop-color="#FFFFFF" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" fill="url(#tk-bg)"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13" stroke="url(#tk-rim)" stroke-width="1"/>
+  <path d="M18 15H27.4L30.2 17.8V49H24.6L21.8 46.2V26.4L19 23.6H14V19L18 15Z" fill="#FFFFFF"/>
+  <path d="M46 15H36.6L33.8 17.8V49H39.4L42.2 46.2V26.4L45 23.6H50V19L46 15Z" fill="#FFFFFF"/>
 </svg>

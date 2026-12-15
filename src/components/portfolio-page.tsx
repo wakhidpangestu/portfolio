@@ -216,7 +216,7 @@ export function PortfolioPage() {
                 alt={PROFILE.hero.headlineIconAlt}
                 width={44}
                 height={44}
-                className="size-9 shrink-0 rounded-xl bg-white object-cover ring-1 ring-black/[0.06] sm:size-11"
+                className="size-9 shrink-0 rounded-[12px] bg-white object-cover shadow-[0_1px_2px_rgba(0,0,0,0.06)] ring-1 ring-black/[0.08] sm:size-11"
               />
             </span>
             {PROFILE.hero.headlineMiddle}{" "}
@@ -266,14 +266,10 @@ export function PortfolioPage() {
                         alt={logo.name}
                         width={44}
                         height={44}
-                        className={`size-11 shrink-0 ${
-                          "plain" in logo && logo.plain
-                            ? "object-contain p-0.5"
-                            : `rounded-xl bg-white ring-1 ring-black/[0.06] ${
-                                logo.fit === "contain"
-                                  ? "object-contain p-1.5"
-                                  : "object-cover"
-                              }`
+                        className={`size-11 shrink-0 rounded-[12px] bg-white shadow-[0_1px_2px_rgba(0,0,0,0.06)] ring-1 ring-black/[0.08] ${
+                          logo.fit === "contain"
+                            ? "object-contain p-1.5"
+                            : "object-cover"
                         }`}
                       />
                     </div>
@@ -331,7 +327,7 @@ export function PortfolioPage() {
                   alt={org.name}
                   width={24}
                   height={24}
-                  className={`size-6 shrink-0 rounded-lg bg-white ring-1 ring-black/[0.06] ${
+                  className={`size-6 shrink-0 rounded-[7px] bg-white shadow-[0_1px_2px_rgba(0,0,0,0.05)] ring-1 ring-black/[0.08] ${
                     org.fit === "contain"
                       ? "object-contain p-0.5"
                       : "object-cover"
@@ -559,7 +555,7 @@ export function PortfolioPage() {
             </h2>
           </div>
 
-          <ul className="grid grid-cols-1 gap-2 min-[440px]:grid-cols-2 sm:grid-cols-3">
+          <ul className="grid grid-cols-1 gap-2 min-[440px]:grid-cols-2">
             {visibleProjects.map((project) => (
               <li key={project.id}>
                 <button
@@ -573,14 +569,10 @@ export function PortfolioPage() {
                     alt={project.name}
                     width={40}
                     height={40}
-                    className={`size-10 shrink-0 ${
-                      project.iconPlain
-                        ? "object-contain"
-                        : `rounded-xl bg-white ring-1 ring-black/[0.06] ${
-                            project.iconFit === "contain"
-                              ? "object-contain p-1"
-                              : "object-cover"
-                          }`
+                    className={`size-10 shrink-0 rounded-[12px] bg-white shadow-[0_1px_2px_rgba(0,0,0,0.06)] ring-1 ring-black/[0.08] ${
+                      project.iconFit === "contain"
+                        ? "object-contain p-1"
+                        : "object-cover"
                     }`}
                   />
                   <div className="min-w-0 flex-1">
@@ -1055,14 +1047,10 @@ export function PortfolioPage() {
                     alt={selectedProject.name}
                     width={44}
                     height={44}
-                    className={`size-11 shrink-0 ${
-                      selectedProject.iconPlain
-                        ? "object-contain"
-                        : `rounded-xl bg-white ring-1 ring-black/[0.06] ${
-                            selectedProject.iconFit === "contain"
-                              ? "object-contain p-1.5"
-                              : "object-cover"
-                          }`
+                    className={`size-11 shrink-0 rounded-[12px] bg-white shadow-[0_1px_2px_rgba(0,0,0,0.06)] ring-1 ring-black/[0.08] ${
+                      selectedProject.iconFit === "contain"
+                        ? "object-contain p-1.5"
+                        : "object-cover"
                     }`}
                   />
                   <div>
@@ -1112,29 +1100,35 @@ export function PortfolioPage() {
                 ))}
               </div>
 
-              <div className="mt-6 flex flex-wrap gap-2.5">
-                {selectedProject.website && (
-                  <a
-                    href={selectedProject.website}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex h-10 items-center gap-2 rounded-full bg-[#1d1d1f] px-4 text-sm font-medium text-white transition hover:bg-black"
-                  >
-                    Visit live site ↗
-                  </a>
-                )}
-                {selectedProject.github && (
-                  <a
-                    href={selectedProject.github}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="inline-flex h-10 items-center gap-2 rounded-full bg-white px-4 text-sm font-medium text-[#1d1d1f] ring-1 ring-black/10 transition hover:ring-black/25"
-                  >
-                    <GithubGlyph className="size-4" />
-                    GitHub
-                  </a>
-                )}
-              </div>
+              {(selectedProject.website || selectedProject.github) && (
+                <div className="mt-6 flex flex-wrap gap-2.5">
+                  {selectedProject.website && (
+                    <a
+                      href={selectedProject.website}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex h-10 items-center gap-2 rounded-full bg-[#1d1d1f] px-4 text-sm font-medium text-white transition hover:bg-black"
+                    >
+                      Visit live site ↗
+                    </a>
+                  )}
+                  {selectedProject.github && (
+                    <a
+                      href={selectedProject.github}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className={
+                        selectedProject.website
+                          ? "inline-flex h-10 items-center gap-2 rounded-full bg-white px-4 text-sm font-medium text-[#1d1d1f] ring-1 ring-black/10 transition hover:ring-black/25"
+                          : "inline-flex h-10 items-center gap-2 rounded-full bg-[#1d1d1f] px-4 text-sm font-medium text-white transition hover:bg-black"
+                      }
+                    >
+                      <GithubGlyph className="size-4" />
+                      GitHub
+                    </a>
+                  )}
+                </div>
+              )}
             </motion.div>
           </motion.div>
         )}

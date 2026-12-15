@@ -1,6 +1,19 @@
 ﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
-  <rect width="64" height="64" fill="#FFFFFF"/>
-  <path d="M13 13H41.5L33.5 21H21V31.5H13V13Z" fill="#111113"/>
-  <path d="M51 51H22.5L30.5 43H43V32.5H51V51Z" fill="#111113"/>
-  <path d="M44.8 13H51V19.2L19.2 51H13V44.8L44.8 13Z" fill="#0052FF"/>
+  <defs>
+    <linearGradient id="zl-bg" x1="32" y1="0" x2="32" y2="64" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#F2F4F8"/>
+    </linearGradient>
+    <linearGradient id="zl-rim" x1="32" y1="1.5" x2="32" y2="62.5" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0F172A" stop-opacity="0.06"/>
+      <stop offset="100%" stop-color="#0F172A" stop-opacity="0.12"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" fill="url(#zl-bg)"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13" stroke="url(#zl-rim)" stroke-width="1"/>
+  <g transform="translate(3.2 3.2) scale(0.9)">
+    <path d="M13 13H41.5L33.5 21H21V31.5H13V13Z" fill="#111113"/>
+    <path d="M51 51H22.5L30.5 43H43V32.5H51V51Z" fill="#111113"/>
+    <path d="M44.8 13H51V19.2L19.2 51H13V44.8L44.8 13Z" fill="#0052FF"/>
+  </g>
 </svg>

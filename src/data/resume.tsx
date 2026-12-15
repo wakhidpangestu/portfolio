@@ -68,13 +68,38 @@ export const DATA = {
   projects: [
     {
       title: "Vantage",
-      dates: "2026 Bittensor Global Hackathon · Track 1 (NetUID 682)",
+      dates: "Bittensor Finney Testnet · NetUID 682",
       description:
-        "Decentralized cybersecurity subnet on Bittensor (NetUID 682) pairing a Hybrid Rust-First Runtime (tokio, axum, ML-DSA-65 PQC) and Python Bittensor v11 CRv3/Yuma3 bridge with a Playwright browser sandbox, Foundry EVM registry, and Chrome MV3 pre-click wallet guard.",
-      tags: ["Rust", "Python", "Bittensor", "Playwright", "Solidity", "Next.js"],
+        "Decentralized cybersecurity subnet live on Bittensor Finney Testnet (NetUID 682, commit_reveal, yuma3, liquid_alpha=True). Pairs a Hybrid Rust-First Runtime (rust/ Cargo workspace compiling to vantage.exe) and thin Python Bittensor v11 / Playwright bridge with a 6-job zero-skip CI, live RPC firewall (/v1/rpc), Chrome MV3 extension, Telegram Guard Bot (@vantage_subnet_bot), and web app.",
+      tags: ["Rust", "Python", "Bittensor v11", "Playwright", "Foundry", "Chrome MV3", "Next.js"],
       image: "/vantage.svg",
       github: "https://github.com/wakhidpangestu/vantage-subnet",
       website: "https://vantage-subnet.vercel.app",
+    },
+    {
+      title: "Kerb",
+      dates: "BNB Privacy Hackathon · Zama Track",
+      description:
+        "Privacy-preserving security architecture for autonomous AI Agents (ERC-8004 / B402) on BNB Smart Chain combining a Blind FHE Policy Firewall, Post-Quantum W-OTS+ Guardian, Noir ZK Vendor Gate, RIP-7212 Passkey, and an ERC-7984 cUSDT Vault.",
+      tags: ["Zama FHEVM", "Noir ZK", "Solidity", "Hardhat", "W-OTS+ PQC", "RIP-7212", "ERC-7984"],
+      image: "/kerb.svg",
+    },
+    {
+      title: "KawanKampus",
+      dates: "Campus Marketplace · Unindra",
+      description:
+        "AI Agent + Peer Worker campus services marketplace for Unindra students with dual fulfillment: Track A AI-automated digital workflows (design, reels, summaries, templates) and Track B 12-digit NPM-verified peer services (tutoring, code and data mentoring, proofreading, campus logistics). Built with QRIS Escrow, Coin Economy, and iOS 26 Liquid Glass UI.",
+      tags: ["Next.js 15", "Supabase", "Postgres RLS", "QRIS Escrow", "Liquid Glass UI", "Vitest", "Playwright"],
+      image: "/kawankampus.svg",
+      github: "https://github.com/wakhidpangestu/kawankampus",
+    },
+    {
+      title: "Teknify",
+      dates: "Planned MVP · Q1 2027",
+      description:
+        "Vertically integrated managed marketplace for home and office mechanical and IT services (Track A: IT laptop and PC B2B maintenance; Track B: AC service and recurring preventive care), combining a free 1-month technician bootcamp (Junior Certified to Full Certified after 30 to 40 orders) with B2C on-demand and B2B retainers, escrow, photo before-after SOP, and 7 to 30 day in-app warranty.",
+      tags: ["Next.js PWA", "Supabase", "PostgreSQL", "QRIS Escrow", "WhatsApp Business"],
+      image: "/teknify.svg",
     },
     {
       title: "ZAP (Zero Answer Policy)",

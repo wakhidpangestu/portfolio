@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="kk-bg" x1="8" y1="4" x2="56" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2563EB"/>
+      <stop offset="55%" stop-color="#1D4ED8"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="kk-rim" x1="32" y1="1" x2="32" y2="63" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.3"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" fill="url(#kk-bg)"/>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13" stroke="url(#kk-rim)" stroke-width="1"/>
+  <!-- Left structural backbone (Track B Peer) -->
+  <rect x="14.2" y="16" width="6.6" height="32" rx="1.6" fill="#FFFFFF"/>
+  <!-- Primary K chevron (Core platform) -->
+  <path d="M33.2 16H40.1L30.1 32L40.1 48H33.2L23.2 32L33.2 16Z" fill="#FFFFFF"/>
+  <!-- Parallel nested chevron (Track A AI engine / second K) -->
+  <path d="M42.8 16H49.7L39.7 32L49.7 48H42.8L32.8 32L42.8 16Z" fill="#FFFFFF" fill-opacity="0.52"/>
+</svg>
