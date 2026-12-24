@@ -24,7 +24,8 @@
 
 ## Flagship Projects
 
-- **Vantage** - Live on Bittensor Finney Testnet (NetUID 682, commit_reveal, yuma3, liquid_alpha=True). Hybrid Rust-First Runtime (rust/ Cargo workspace -> vantage.exe) + thin Python Bittensor v11 / Playwright bridge, 6-job zero-skip CI, live RPC firewall (/v1/rpc), Chrome MV3 extension, Telegram Guard Bot (@vantage_subnet_bot) | https://vantage-subnet.vercel.app | https://github.com/wakhidpangestu/vantage-subnet
+- **Vantage** - Live on Bittensor Testnet (NetUID 682, commit_reveal, yuma3, liquid_alpha=True). Hybrid Rust-First Runtime (rust/ Cargo workspace -> vantage.exe) + thin Python Bittensor v11 / Playwright bridge, 6-job zero-skip CI, live RPC firewall (/v1/rpc), Chrome MV3 extension, Telegram Guard Bot (@vantage_subnet_bot) | https://vantage-subnet.vercel.app | https://github.com/wakhidpangestu/vantage-subnet
+- **Payung ZEC** - BNB Privacy Hackathon · ZEC Track. Weekly price protection for ZEC holders that keeps the size of their position private: a zero-knowledge proof separates the ticket purchase from the payout. Prototype on BSC Testnet with test money and a test price, unaudited.
 - **Kerb** - BNB Privacy Hackathon · Zama Track. Blind FHE Policy Firewall, Post-Quantum W-OTS+ Guardian, Noir ZK Vendor Gate, RIP-7212 Passkey & ERC-7984 cUSDT Vault for autonomous AI Agents (ERC-8004 / B402) on BNB Smart Chain
 - **KawanKampus** - AI Agent + NPM-verified peer campus services marketplace for Unindra students (Track A AI workflows + Track B 12-digit NPM peer services, QRIS Escrow + Coin Economy, iOS 26 Liquid Glass UI) | https://github.com/wakhidpangestu/kawankampus
 - **Teknify** - Planned MVP (Q1 2027). Vertically integrated managed marketplace for home and office mechanical and IT services (IT laptop/PC B2B maintenance + AC service, free 1-month technician bootcamp, escrow, photo before-after SOP, 7 to 30 day warranty)

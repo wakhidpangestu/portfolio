@@ -67,7 +67,7 @@ export const CV_DATA = {
     },
   ],
   summary:
-    "Full-Stack, AI Systems & Web3 Engineer, Founder & CTO at ZenLab Studio, and Informatics Engineering student (GPA 3.72/4.00) with 2+ years of experience operating in a Forward-Deployed Engineering (FDE) style: taking ambiguous, real-world problems from 0-to-1 into shipped production systems across AI, Web3, full-stack, and security tooling. Achieved 6+ national and global hackathon placements in a focused 2-month sprint (Vantage NetUID 682, R303 #7 Solo in Top 10, Guyub Top 20, Zaky #9, ZAP #10, Pandu #12) and mentored AI Engineer learners at Dicoding UNINDRA. Open to Forward Deployed Engineer (FDE), Founding Engineer, and AI Systems Engineer (MTS-track) roles.",
+    "Full-Stack, AI Systems & Web3 Engineer, Founder & CTO at ZenLab Studio, and Informatics Engineering student (GPA 3.72/4.00) with 2+ years of experience operating in a Forward-Deployed Engineering (FDE) style: taking ambiguous, real-world problems from 0-to-1 into shipped production systems across AI, Web3, full-stack, and security tooling. Earned 5 national hackathon placements (R303 #7 in Phase 2 as solo entry, Guyub Top 20, Zaky #9, ZAP #10, Pandu #12), currently building Vantage, Kerb, and Payung ZEC in ongoing global and ecosystem hackathons, and mentored AI Engineer learners at Dicoding UNINDRA. Open to Forward Deployed Engineer (FDE), Founding Engineer, and AI Systems Engineer (MTS-track) roles.",
   experiences: [
     {
       company: "ZenLab Studio",
@@ -175,7 +175,7 @@ export const CV_DATA = {
             text: "Engineered a geo-vantage anti-cloaking and wallet-drainer threat subnet for ",
           },
           {
-            text: "2026 Bittensor Global Hackathon Track 1 (NetUID 682)",
+            text: "2026 Bittensor Global Hackathon Track 1 (testnet NetUID 682)",
             bold: true,
           },
           {
@@ -194,6 +194,19 @@ export const CV_DATA = {
         ],
       ],
       tech: "Rust (tokio, axum, ML-DSA-65 PQC), Python, Bittensor v11, Playwright, Foundry / Solidity, Chrome MV3, Next.js.",
+    },
+    {
+      title: "Payung ZEC - Private Weekly Price Protection",
+      urlDisplay: "payung-zec.vercel.app",
+      urlHref: "https://payung-zec.vercel.app",
+      bullets: [
+        [
+          { text: "BNB Chain Privacy Hackathon (ZEC Track): built a BSC Testnet prototype that uses " },
+          { text: "zero-knowledge proofs", bold: true },
+          { text: " to separate ticket purchases from payouts, keeping position size private (test money, unaudited)." },
+        ],
+      ],
+      tech: "Solidity, Semaphore, Foundry, Zcash Testnet, Pyth, viem, Vite.",
     },
     {
       title: "R303 (JUDOLRADAR OS) - Cyber OSINT & Anti-Gambling Radar",
@@ -250,36 +263,6 @@ export const CV_DATA = {
       ],
       tech: "Next.js, TypeScript, Three.js / WebGL, Python, SymPy.",
     },
-    {
-      title: "Zaky - Federated Zakat Distribution Verification Network",
-      urlDisplay: "zakyapp.vercel.app",
-      urlHref: "https://zakyapp.vercel.app",
-      bullets: [
-        [
-          {
-            text: "Architected a federated verification network with 4-eyes segregation, append-only hash-chain audit trails, Ed25519 cross-institutional attestation, and a 3D office simulation (",
-          },
-          { text: "UINIC 8.0 - #9 Top Semifinalist", bold: true },
-          { text: ")." },
-        ],
-      ],
-      tech: "Next.js, TypeScript, PostgreSQL, Three.js, Ed25519, Tailwind CSS.",
-    },
-    {
-      title: "Pandu - Web3 Real-World Asset (RWA) Platform",
-      urlDisplay: "panduweb3.my.id",
-      urlHref: "https://www.panduweb3.my.id",
-      bullets: [
-        [
-          {
-            text: "Built a Web3 RWA prototype exploring composable onchain rails for real-world asset accessibility during the Ethereum Jakarta sprint (",
-          },
-          { text: "ETHJKT Hackathon 2026 - #12 Placement", bold: true },
-          { text: ")." },
-        ],
-      ],
-      tech: "TypeScript, Solidity, Viem, Ethereum.",
-    },
   ] as CvProject[],
   education: [
     {
@@ -307,6 +290,10 @@ export const CV_DATA = {
     {
       lead: "Zama Track Participant (Ongoing)",
       detail: "BNB Privacy Hackathon (Dec 2026 - Jan 2027) | Project: Kerb",
+    },
+    {
+      lead: "ZEC Track Participant (Ongoing)",
+      detail: "BNB Privacy Hackathon (Dec 2026 - Jan 2027) | Project: Payung ZEC",
     },
     {
       lead: "Top Final #7 (Score 414.7, Only Solo in Top 10; Final Pending)",

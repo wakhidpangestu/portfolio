@@ -68,9 +68,9 @@ export const DATA = {
   projects: [
     {
       title: "Vantage",
-      dates: "Bittensor Finney Testnet · NetUID 682",
+      dates: "Bittensor Testnet · NetUID 682",
       description:
-        "Decentralized cybersecurity subnet live on Bittensor Finney Testnet (NetUID 682, commit_reveal, yuma3, liquid_alpha=True). Pairs a Hybrid Rust-First Runtime (rust/ Cargo workspace compiling to vantage.exe) and thin Python Bittensor v11 / Playwright bridge with a 6-job zero-skip CI, live RPC firewall (/v1/rpc), Chrome MV3 extension, Telegram Guard Bot (@vantage_subnet_bot), and web app.",
+        "Decentralized cybersecurity subnet live on Bittensor Testnet (NetUID 682, commit_reveal, yuma3, liquid_alpha=True). Pairs a Hybrid Rust-First Runtime (rust/ Cargo workspace compiling to vantage.exe) and thin Python Bittensor v11 / Playwright bridge with a 6-job zero-skip CI, live RPC firewall (/v1/rpc), Chrome MV3 extension, Telegram Guard Bot (@vantage_subnet_bot), and web app.",
       tags: ["Rust", "Python", "Bittensor v11", "Playwright", "Foundry", "Chrome MV3", "Next.js"],
       image: "/vantage.svg",
       github: "https://github.com/wakhidpangestu/vantage-subnet",
@@ -83,6 +83,16 @@ export const DATA = {
         "Privacy-preserving security architecture for autonomous AI Agents (ERC-8004 / B402) on BNB Smart Chain combining a Blind FHE Policy Firewall, Post-Quantum W-OTS+ Guardian, Noir ZK Vendor Gate, RIP-7212 Passkey, and an ERC-7984 cUSDT Vault.",
       tags: ["Zama FHEVM", "Noir ZK", "Solidity", "Hardhat", "W-OTS+ PQC", "RIP-7212", "ERC-7984"],
       image: "/kerb.png",
+    },
+    {
+      title: "Payung ZEC",
+      dates: "BNB Privacy Hackathon · ZEC Track",
+      description:
+        "Weekly price protection for ZEC holders that keeps the size of their position private: a zero-knowledge proof separates the ticket purchase from the payout. Prototype on BSC Testnet with test money and a test price, unaudited.",
+      tags: ["Solidity", "Semaphore ZK", "Foundry", "Zcash", "Pyth", "viem"],
+      image: "/payung.svg",
+      github: "https://github.com/wakhidpangestu/payung-zec",
+      website: "https://payung-zec.vercel.app",
     },
     {
       title: "KawanKampus",
@@ -99,7 +109,7 @@ export const DATA = {
       description:
         "Vertically integrated managed marketplace for home and office mechanical and IT services (Track A: IT laptop and PC B2B maintenance; Track B: AC service and recurring preventive care), combining a free 1-month technician bootcamp (Junior Certified to Full Certified after 30 to 40 orders) with B2C on-demand and B2B retainers, escrow, photo before-after SOP, and 7 to 30 day in-app warranty.",
       tags: ["Next.js PWA", "Supabase", "PostgreSQL", "QRIS Escrow", "WhatsApp Business"],
-      image: "/teknify.png",
+      image: "/teknify.svg",
     },
     {
       title: "ZAP (Zero Answer Policy)",
@@ -149,7 +159,7 @@ export const DATA = {
       dates: "Track 1 · Ongoing (Checkpoint #2) · Dec 2026 - Jan 2027",
       logoUrl: "/bittensor.svg",
       description:
-        "Building Vantage (Subnet 682 live on Finney Testnet), a Hybrid Rust + Python Bittensor v11 geo-vantage threat and anti-cloaking cybersecurity subnet with Hard Gate rewards, /24 Sybil defense, and pre-click drainer intelligence.",
+        "Building Vantage (Subnet 682 live on Testnet), a Hybrid Rust + Python Bittensor v11 geo-vantage threat and anti-cloaking cybersecurity subnet with Hard Gate rewards, /24 Sybil defense, and pre-click drainer intelligence.",
       github: "https://github.com/wakhidpangestu/vantage-subnet",
     },
     {
